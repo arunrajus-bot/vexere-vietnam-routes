@@ -1,0 +1,687 @@
+﻿id,slug,display_name,province,type,category,active_routes_from,active_routes_to,vexere_url
+11,an-giang,An Giang,An Giang,Province,other,113,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t11.html
+12,ba-ria-vung-tau,Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,Province,other,221,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t12.html
+13,bac-giang,Bac Giang,Bắc Giang,Province,other,39,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t13.html
+14,bac-kan,Bac Kan,Bắc Kạn,Province,other,10,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t14.html
+15,bac-lieu,Bac Lieu,Bạc Liêu,Province,other,135,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t15.html
+16,bac-ninh,Bac Ninh,Bắc Ninh,Province,other,79,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t16.html
+17,ben-tre,Ben Tre,Bến Tre,Province,other,78,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t17.html
+18,binh-dinh,Binh Dinh,Bình Định,Province,other,257,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t18.html
+19,binh-duong,Binh Duong,Bình Dương,Province,other,323,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t19.html
+21,an-phu-an-giang,An Phu An Giang,An Giang,District/City,other,19,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t21.html
+22,chau-doc-an-giang,Chau Doc An Giang,An Giang,District/City,other,95,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t22.html
+23,chau-phu-an-giang,Chau Phu An Giang,An Giang,District/City,other,83,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t23.html
+24,chau-thanh-an-giang,Chau Thanh An Giang,An Giang,District/City,other,87,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t24.html
+25,cho-moi-an-giang,Cho Moi An Giang,An Giang,District/City,other,78,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t25.html
+26,long-xuyen-an-giang,Long Xuyen An Giang,An Giang,District/City,other,97,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t26.html
+27,phu-tan-an-giang,Phu Tan An Giang,An Giang,District/City,other,26,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t27.html
+28,tan-chau-an-giang,Tan Chau An Giang,An Giang,District/City,other,30,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t28.html
+110,binh-phuoc,Binh Phuoc,Bình Phước,Province,province,254,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t110.html
+111,an-giang,An Giang,An Giang,Province,province,270,137,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t111.html
+112,ca-mau,Ca Mau,Cà Mau,Province,province,141,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t112.html
+113,can-tho,Can Tho,Cần Thơ,Province,province,174,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t113.html
+114,cao-bang,Cao Bang,Cao Bằng,Province,province,44,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t114.html
+115,da-nang,Da Nang,Đà Nẵng,Province,province,303,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t115.html
+116,dak-lak,Dak Lak,Đắk Lắk,Province,province,250,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t116.html
+117,dak-nong,Dak Nong,Đắk Nông,Province,province,253,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t117.html
+118,dien-bien,Dien Bien,Điện Biên,Province,province,3,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t118.html
+119,dong-nai,Dong Nai,Đồng Nai,Province,province,343,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t119.html
+120,dong-thap,Dong Thap,Đồng Tháp,Province,province,162,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t120.html
+121,ba-ria-vung-tau,Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,Province,province,214,238,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t121.html
+122,ha-giang,Ha Giang,Hà Giang,Province,province,66,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t122.html
+123,ha-nam,Ha Nam,Hà Nam,Province,province,133,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t123.html
+124,ha-noi,Ha Noi,Hà Nội,Province,province,305,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t124.html
+125,ha-tinh,Ha Tinh,Hà Tĩnh,Province,province,172,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t125.html
+126,hai-duong,Hai Duong,Hải Dương,Province,province,91,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t126.html
+127,hai-phong,Hai Phong,Hải Phòng,Province,province,121,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t127.html
+128,hau-giang,Hau Giang,Hậu Giang,Province,province,110,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t128.html
+129,sai-gon,Sai Gon,TP Hồ Chí Minh,Province,province,402,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t129.html
+130,hoa-binh,Hoa Binh,Hòa Bình,Province,province,15,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t130.html
+131,hung-yen,Hung Yen,Hưng Yên,Province,province,76,39,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t131.html
+132,khanh-hoa,Khanh Hoa,Khánh Hòa,Province,province,293,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t132.html
+133,kien-giang,Kien Giang,Kiên Giang,Province,province,142,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t133.html
+134,kon-tum,Kon Tum,Kon Tum,Province,province,157,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t134.html
+135,lai-chau,Lai Chau,Lai Châu,Province,province,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t135.html
+136,lam-dong,Lam Dong,Lâm Đồng,Province,province,207,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t136.html
+137,lang-son,Lang Son,Lạng Sơn,Province,province,40,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t137.html
+138,lao-cai,Lao Cai,Lào Cai,Province,province,106,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t138.html
+139,long-an,Long An,Long An,Province,province,186,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t139.html
+140,nam-dinh,Nam Dinh,Nam Định,Province,province,89,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t140.html
+141,nghe-an,Nghe An,Nghệ An,Province,province,194,10,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t141.html
+142,ninh-binh,Ninh Binh,Ninh Bình,Province,province,191,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t142.html
+143,ninh-thuan,Ninh Thuan,Ninh Thuận,Province,province,258,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t143.html
+144,phu-tho,Phu Tho,Phú Thọ,Province,province,76,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t144.html
+145,phu-yen,Phu Yen,Phú Yên,Province,province,255,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t145.html
+146,quang-binh,Quang Binh,Quảng Bình,Province,province,252,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t146.html
+147,quang-nam,Quang Nam,Quảng Nam,Province,province,274,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t147.html
+148,quang-ngai,Quang Ngai,Quảng Ngãi,Province,province,219,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t148.html
+149,quang-ninh,Quang Ninh,Quảng Ninh,Province,province,120,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t149.html
+150,quang-tri,Quang Tri,Quảng Trị,Province,province,255,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t150.html
+151,bac-lieu,Bac Lieu,Bạc Liêu,Province,province,120,132,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t151.html
+152,son-la,Son La,Sơn La,Province,province,41,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t152.html
+153,tay-ninh,Tay Ninh,Tây Ninh,Province,province,131,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t153.html
+154,thai-binh,Thai Binh,Thái Bình,Province,province,78,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t154.html
+155,thai-nguyen,Thai Nguyen,Thái Nguyên,Province,province,89,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t155.html
+156,thanh-hoa,Thanh Hoa,Thanh Hóa,Province,province,186,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t156.html
+157,thua-thien-hue,Thua Thien Hue,Thừa Thiên Huế,Province,province,269,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t157.html
+158,tien-giang,Tien Giang,Tiền Giang,Province,province,213,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t158.html
+159,tra-vinh,Tra Vinh,Trà Vinh,Province,province,61,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t159.html
+160,tuyen-quang,Tuyen Quang,Tuyên Quang,Province,province,19,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t160.html
+161,vinh-long,Vinh Long,Vĩnh Long,Province,province,178,79,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t161.html
+162,vinh-phuc,Vinh Phuc,Vĩnh Phúc,Province,province,58,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t162.html
+163,yen-bai,Yen Bai,Yên Bái,Province,province,24,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t163.html
+210,tinh-bien-an-giang,Tinh Bien An Giang,An Giang,District/City,province,91,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t210.html
+211,tri-ton-an-giang,Tri Ton An Giang,An Giang,District/City,province,43,43,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t211.html
+212,phu-my-ba-ria-vung-tau,Phu My Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,District/City,province,195,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t212.html
+213,vung-tau-ba-ria-vung-tau,Vung Tau Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,District/City,province,199,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t213.html
+214,xuyen-moc-ba-ria-vung-tau,Xuyen Moc Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,District/City,province,136,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t214.html
+215,ba-ria-ba-ria-vung-tau,Ba Ria Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,District/City,province,164,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t215.html
+216,chau-duc-ba-ria-vung-tau,Chau Duc Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,District/City,province,55,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t216.html
+218,dat-do-ba-ria-vung-tau,Dat Do Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,District/City,province,124,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t218.html
+219,long-dien-ba-ria-vung-tau,Long Dien Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,District/City,province,101,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t219.html
+220,bac-giang-bac-giang,Bac Giang Bac Giang,Bắc Giang,District/City,province,35,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t220.html
+222,lang-giang-bac-giang,Lang Giang Bac Giang,Bắc Giang,District/City,province,11,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t222.html
+230,ba-be-bac-kan,Ba Be Bac Kan,Bắc Kạn,District/City,province,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t230.html
+232,bac-kan-bac-kan,Bac Kan Bac Kan,Bắc Kạn,District/City,province,7,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t232.html
+234,cho-moi-bac-kan,Cho Moi Bac Kan,Bắc Kạn,District/City,province,4,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t234.html
+238,bac-lieu-bac-lieu,Bac Lieu Bac Lieu,Bạc Liêu,District/City,province,123,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t238.html
+239,dong-hai-bac-lieu,Dong Hai Bac Lieu,Bạc Liêu,District/City,province,69,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t239.html
+240,gia-rai-bac-lieu,Gia Rai Bac Lieu,Bạc Liêu,District/City,province,113,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t240.html
+241,chau-thanh-an-giang,Chau Thanh An Giang,An Giang,District/City,province,60,52,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t241.html
+242,hong-dan-bac-lieu,Hong Dan Bac Lieu,Bạc Liêu,District/City,province,38,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t242.html
+243,phuoc-long-bac-lieu,Phuoc Long Bac Lieu,Bạc Liêu,District/City,province,63,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t243.html
+244,vinh-loi-bac-lieu,Vinh Loi Bac Lieu,Bạc Liêu,District/City,province,50,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t244.html
+245,bac-ninh-bac-ninh,Bac Ninh Bac Ninh,Bắc Ninh,District/City,province,79,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t245.html
+246,gia-binh-bac-ninh,Gia Binh Bac Ninh,Bắc Ninh,District/City,province,4,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t246.html
+248,que-vo-bac-ninh,Que Vo Bac Ninh,Bắc Ninh,District/City,province,13,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t248.html
+250,tien-du-bac-ninh,Tien Du Bac Ninh,Bắc Ninh,District/City,province,3,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t250.html
+251,cho-moi-an-giang,Cho Moi An Giang,An Giang,District/City,province,9,41,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t251.html
+252,yen-phong-bac-ninh,Yen Phong Bac Ninh,Bắc Ninh,District/City,province,16,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t252.html
+254,ben-tre-ben-tre,Ben Tre Ben Tre,Bến Tre,District/City,province,78,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t254.html
+256,chau-thanh-ben-tre,Chau Thanh Ben Tre,Bến Tre,District/City,province,45,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t256.html
+257,cho-lach-ben-tre,Cho Lach Ben Tre,Bến Tre,District/City,province,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t257.html
+258,giong-trom-ben-tre,Giong Trom Ben Tre,Bến Tre,District/City,province,9,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t258.html
+259,mo-cay-bac-ben-tre,Mo Cay Bac Ben Tre,Bến Tre,District/City,province,25,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t259.html
+260,mo-cay-nam-ben-tre,Mo Cay Nam Ben Tre,Bến Tre,District/City,province,37,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t260.html
+261,long-xuyen-an-giang,Long Xuyen An Giang,An Giang,District/City,province,14,117,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t261.html
+263,an-nhon-binh-dinh,An Nhon Binh Dinh,Bình Định,District/City,province,213,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t263.html
+264,hoai-an-binh-dinh,Hoai An Binh Dinh,Bình Định,District/City,province,85,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t264.html
+265,hoai-nhon-binh-dinh,Hoai Nhon Binh Dinh,Bình Định,District/City,province,202,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t265.html
+266,phu-cat-binh-dinh,Phu Cat Binh Dinh,Bình Định,District/City,province,206,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t266.html
+267,phu-my-binh-dinh,Phu My Binh Dinh,Bình Định,District/City,province,202,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t267.html
+268,quy-nhon-binh-dinh,Quy Nhon Binh Dinh,Bình Định,District/City,province,250,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t268.html
+269,tay-son-binh-dinh,Tay Son Binh Dinh,Bình Định,District/City,province,95,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t269.html
+270,tuy-phuoc-binh-dinh,Tuy Phuoc Binh Dinh,Bình Định,District/City,province,207,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t270.html
+271,phu-tan-an-giang,Phu Tan An Giang,An Giang,District/City,province,10,27,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t271.html
+272,vinh-thanh-binh-dinh,Vinh Thanh Binh Dinh,Bình Định,District/City,province,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t272.html
+273,ben-cat-binh-duong,Ben Cat Binh Duong,Bình Dương,District/City,province,246,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t273.html
+274,dau-tieng-binh-duong,Dau Tieng Binh Duong,Bình Dương,District/City,province,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t274.html
+275,di-an-binh-duong,Di An Binh Duong,Bình Dương,District/City,province,209,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t275.html
+276,phu-giao-binh-duong,Phu Giao Binh Duong,Bình Dương,District/City,province,120,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t276.html
+277,tan-uyen-binh-duong,Tan Uyen Binh Duong,Bình Dương,District/City,province,188,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t277.html
+278,thu-dau-mot-binh-duong,Thu Dau Mot Binh Duong,Bình Dương,District/City,province,249,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t278.html
+279,thuan-an-binh-duong,Thuan An Binh Duong,Bình Dương,District/City,province,237,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t279.html
+280,binh-long-binh-phuoc,Binh Long Binh Phuoc,Bình Phước,District/City,province,98,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t280.html
+281,bu-dang-binh-phuoc,Bu Dang Binh Phuoc,Bình Phước,District/City,province,168,33,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t281.html
+282,bu-dop-binh-phuoc,Bu Dop Binh Phuoc,Bình Phước,District/City,province,101,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t282.html
+283,bu-gia-map-binh-phuoc,Bu Gia Map Binh Phuoc,Bình Phước,District/City,province,93,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t283.html
+284,chon-thanh-binh-phuoc,Chon Thanh Binh Phuoc,Bình Phước,District/City,province,175,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t284.html
+285,dong-phu-binh-phuoc,Dong Phu Binh Phuoc,Bình Phước,District/City,province,143,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t285.html
+286,dong-xoai-binh-phuoc,Dong Xoai Binh Phuoc,Bình Phước,District/City,province,239,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t286.html
+287,hon-quan-binh-phuoc,Hon Quan Binh Phuoc,Bình Phước,District/City,province,70,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t287.html
+288,loc-ninh-binh-phuoc,Loc Ninh Binh Phuoc,Bình Phước,District/City,province,96,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t288.html
+289,phuoc-long-binh-phuoc,Phuoc Long Binh Phuoc,Bình Phước,District/City,province,105,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t289.html
+290,bac-binh-binh-thuan,Bac Binh Binh Thuan,Bình Thuận,District/City,province,153,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t290.html
+292,ham-tan-binh-thuan,Ham Tan Binh Thuan,Bình Thuận,District/City,province,170,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t292.html
+293,ham-thuan-bac-binh-thuan,Ham Thuan Bac Binh Thuan,Bình Thuận,District/City,province,89,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t293.html
+294,ham-thuan-nam-binh-thuan,Ham Thuan Nam Binh Thuan,Bình Thuận,District/City,province,127,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t294.html
+295,la-gi-binh-thuan,La Gi Binh Thuan,Bình Thuận,District/City,province,92,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t295.html
+296,phan-thiet-binh-thuan,Phan Thiet Binh Thuan,Bình Thuận,District/City,province,255,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t296.html
+298,tanh-linh-binh-thuan,Tanh Linh Binh Thuan,Bình Thuận,District/City,province,10,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t298.html
+299,tuy-phong-binh-thuan,Tuy Phong Binh Thuan,Bình Thuận,District/City,province,157,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t299.html
+2100,ca-mau-ca-mau,Ca Mau Ca Mau,Cà Mau,District/City,district_2k,141,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2100.html
+2101,tinh-bien-an-giang,Tinh Bien An Giang,An Giang,District/City,district_2k,99,61,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2101.html
+2102,dam-doi-ca-mau,Dam Doi Ca Mau,Cà Mau,District/City,district_2k,100,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2102.html
+2103,nam-can-ca-mau,Nam Can Ca Mau,Cà Mau,District/City,district_2k,107,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2103.html
+2104,ngoc-hien-ca-mau,Ngoc Hien Ca Mau,Cà Mau,District/City,district_2k,41,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2104.html
+2105,phu-tan-ca-mau,Phu Tan Ca Mau,Cà Mau,District/City,district_2k,27,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2105.html
+2106,thoi-binh-ca-mau,Thoi Binh Ca Mau,Cà Mau,District/City,district_2k,84,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2106.html
+2107,tran-van-thoi-ca-mau,Tran Van Thoi Ca Mau,Cà Mau,District/City,district_2k,81,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2107.html
+2108,u-minh-ca-mau,U Minh Ca Mau,Cà Mau,District/City,district_2k,68,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2108.html
+2109,binh-thuy-can-tho,Binh Thuy Can Tho,Cần Thơ,District/City,district_2k,10,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2109.html
+2110,cai-rang-can-tho,Cai Rang Can Tho,Cần Thơ,District/City,district_2k,167,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2110.html
+2112,ninh-kieu-can-tho,Ninh Kieu Can Tho,Cần Thơ,District/City,district_2k,50,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2112.html
+2113,o-mon-can-tho,O Mon Can Tho,Cần Thơ,District/City,district_2k,20,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2113.html
+2119,bao-lac-cao-bang,Bao Lac Cao Bang,Cao Bằng,District/City,district_2k,14,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2119.html
+2120,bao-lam-cao-bang,Bao Lam Cao Bang,Cao Bằng,District/City,district_2k,13,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2120.html
+2121,cao-bang-cao-bang,Cao Bang Cao Bang,Cao Bằng,District/City,district_2k,38,210,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2121.html
+2122,ha-quang-cao-bang,Ha Quang Cao Bang,Cao Bằng,District/City,district_2k,4,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2122.html
+2124,hoa-an-cao-bang,Hoa An Cao Bang,Cao Bằng,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2124.html
+2126,phuc-hoa-cao-bang,Phuc Hoa Cao Bang,Cao Bằng,District/City,district_2k,9,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2126.html
+2130,tra-linh-cao-bang,Tra Linh Cao Bang,Cao Bằng,District/City,district_2k,13,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2130.html
+2131,vung-tau-ba-ria-vung-tau,Vung Tau Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,District/City,district_2k,22,220,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2131.html
+2136,lien-chieu-da-nang,Lien Chieu Da Nang,Đà Nẵng,District/City,district_2k,258,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2136.html
+2137,ngu-hanh-son-da-nang,Ngu Hanh Son Da Nang,Đà Nẵng,District/City,district_2k,22,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2137.html
+2139,thanh-khe-da-nang,Thanh Khe Da Nang,Đà Nẵng,District/City,district_2k,115,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2139.html
+2141,xuyen-moc-ba-ria-vung-tau,Xuyen Moc Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,District/City,district_2k,28,129,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2141.html
+2142,buon-ho-dak-lak,Buon Ho Dak Lak,Đắk Lắk,District/City,district_2k,174,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2142.html
+2143,buon-ma-thuot-dak-lak,Buon Ma Thuot Dak Lak,Đắk Lắk,District/City,district_2k,249,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2143.html
+2144,cu-kuin-dak-lak,Cu Kuin Dak Lak,Đắk Lắk,District/City,district_2k,81,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2144.html
+2145,cu-m-gar-dak-lak,Cu M Gar Dak Lak,Đắk Lắk,District/City,district_2k,91,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2145.html
+2146,ea-h-leo-dak-lak,Ea H Leo Dak Lak,Đắk Lắk,District/City,district_2k,174,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2146.html
+2147,ea-kar-dak-lak,Ea Kar Dak Lak,Đắk Lắk,District/City,district_2k,136,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2147.html
+2148,ea-sup-dak-lak,Ea Sup Dak Lak,Đắk Lắk,District/City,district_2k,24,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2148.html
+2149,krong-ana-dak-lak,Krong Ana Dak Lak,Đắk Lắk,District/City,district_2k,22,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2149.html
+2150,krong-bong-dak-lak,Krong Bong Dak Lak,Đắk Lắk,District/City,district_2k,64,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2150.html
+2151,ba-ria-ba-ria-vung-tau,Ba Ria Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,District/City,district_2k,136,165,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2151.html
+2152,krong-nang-dak-lak,Krong Nang Dak Lak,Đắk Lắk,District/City,district_2k,54,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2152.html
+2153,krong-pak-dak-lak,Krong Pak Dak Lak,Đắk Lắk,District/City,district_2k,136,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2153.html
+2154,lak-dak-lak,Lak Dak Lak,Đắk Lắk,District/City,district_2k,60,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2154.html
+2155,m-drak-dak-lak,M Drak Dak Lak,Đắk Lắk,District/City,district_2k,103,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2155.html
+2156,cu-jut-dak-nong,Cu Jut Dak Nong,Đắk Nông,District/City,district_2k,164,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2156.html
+2157,dak-glong-dak-nong,Dak Glong Dak Nong,Đắk Nông,District/City,district_2k,43,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2157.html
+2158,dak-mil-dak-nong,Dak Mil Dak Nong,Đắk Nông,District/City,district_2k,175,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2158.html
+2159,dak-r-lap-dak-nong,Dak R Lap Dak Nong,Đắk Nông,District/City,district_2k,176,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2159.html
+2160,dak-song-dak-nong,Dak Song Dak Nong,Đắk Nông,District/City,district_2k,166,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2160.html
+2161,gia-nghia-dak-nong,Gia Nghia Dak Nong,Đắk Nông,District/City,district_2k,235,58,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2161.html
+2162,krong-no-dak-nong,Krong No Dak Nong,Đắk Nông,District/City,district_2k,70,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2162.html
+2164,dien-bien-dien-bien,Dien Bien Dien Bien,Điện Biên,District/City,district_2k,3,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2164.html
+2166,dien-bien-phu-dien-bien,Dien Bien Phu Dien Bien,Điện Biên,District/City,district_2k,3,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2166.html
+2172,tua-chua-dien-bien,Tua Chua Dien Bien,Điện Biên,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2172.html
+2173,tuan-giao-dien-bien,Tuan Giao Dien Bien,Điện Biên,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2173.html
+2174,bien-hoa-dong-nai,Bien Hoa Dong Nai,Đồng Nai,District/City,district_2k,294,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2174.html
+2175,cam-my-dong-nai,Cam My Dong Nai,Đồng Nai,District/City,district_2k,91,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2175.html
+2176,dinh-quan-dong-nai,Dinh Quan Dong Nai,Đồng Nai,District/City,district_2k,114,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2176.html
+2177,long-khanh-dong-nai,Long Khanh Dong Nai,Đồng Nai,District/City,district_2k,224,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2177.html
+2178,thot-not-can-tho,Thot Not Can Tho,Cần Thơ,District/City,district_2k,28,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2178.html
+2179,nhon-trach-dong-nai,Nhon Trach Dong Nai,Đồng Nai,District/City,district_2k,121,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2179.html
+2180,vinh-thanh-can-tho,Vinh Thanh Can Tho,Cần Thơ,District/City,district_2k,40,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2180.html
+2181,thong-nhat-dong-nai,Thong Nhat Dong Nai,Đồng Nai,District/City,district_2k,206,119,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2181.html
+2182,trang-bom-dong-nai,Trang Bom Dong Nai,Đồng Nai,District/City,district_2k,243,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2182.html
+2183,vinh-cuu-dong-nai,Vinh Cuu Dong Nai,Đồng Nai,District/City,district_2k,29,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2183.html
+2184,xuan-loc-dong-nai,Xuan Loc Dong Nai,Đồng Nai,District/City,district_2k,171,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2184.html
+2185,thanh-pho-cao-lanh-dong-thap,Thanh Pho Cao Lanh Dong Thap,Đồng Tháp,District/City,district_2k,91,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2185.html
+2186,huyen-cao-lanh-dong-thap,Huyen Cao Lanh Dong Thap,Đồng Tháp,District/City,district_2k,40,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2186.html
+2187,chau-thanh-dong-thap,Chau Thanh Dong Thap,Đồng Tháp,District/City,district_2k,92,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2187.html
+2188,thi-xa-hong-ngu-dong-thap,Thi Xa Hong Ngu Dong Thap,Đồng Tháp,District/City,district_2k,18,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2188.html
+2189,huyen-hong-ngu-dong-thap,Huyen Hong Ngu Dong Thap,Đồng Tháp,District/City,district_2k,9,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2189.html
+2190,lai-vung-dong-thap,Lai Vung Dong Thap,Đồng Tháp,District/City,district_2k,88,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2190.html
+2191,lap-vo-dong-thap,Lap Vo Dong Thap,Đồng Tháp,District/City,district_2k,120,77,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2191.html
+2192,sa-dec-dong-thap,Sa Dec Dong Thap,Đồng Tháp,District/City,district_2k,127,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2192.html
+2193,tam-nong-dong-thap,Tam Nong Dong Thap,Đồng Tháp,District/City,district_2k,33,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2193.html
+2194,cam-le-da-nang,Cam Le Da Nang,Đà Nẵng,District/City,district_2k,186,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2194.html
+2195,hai-chau-da-nang,Hai Chau Da Nang,Đà Nẵng,District/City,district_2k,97,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2195.html
+2196,hoa-vang-da-nang,Hoa Vang Da Nang,Đà Nẵng,District/City,district_2k,174,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2196.html
+2197,an-khe-gia-lai,An Khe Gia Lai,Gia Lai,District/City,district_2k,98,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2197.html
+2198,ayun-pa-gia-lai,Ayun Pa Gia Lai,Gia Lai,District/City,district_2k,29,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2198.html
+2199,chu-pah-gia-lai,Chu Pah Gia Lai,Gia Lai,District/City,district_2k,124,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2199.html
+2200,son-tra-da-nang,Son Tra Da Nang,Đà Nẵng,District/City,district_2k,104,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2200.html
+2201,chu-puh-gia-lai,Chu Puh Gia Lai,Gia Lai,District/City,district_2k,145,35,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2201.html
+2202,chu-se-gia-lai,Chu Se Gia Lai,Gia Lai,District/City,district_2k,164,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2202.html
+2203,dak-doa-gia-lai,Dak Doa Gia Lai,Gia Lai,District/City,district_2k,92,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2203.html
+2204,dak-po-gia-lai,Dak Po Gia Lai,Gia Lai,District/City,district_2k,80,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2204.html
+2205,duc-co-gia-lai,Duc Co Gia Lai,Gia Lai,District/City,district_2k,16,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2205.html
+2206,ia-grai-gia-lai,Ia Grai Gia Lai,Gia Lai,District/City,district_2k,19,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2206.html
+2207,ia-pa-gia-lai,Ia Pa Gia Lai,Gia Lai,District/City,district_2k,20,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2207.html
+2208,kbang-gia-lai,Kbang Gia Lai,Gia Lai,District/City,district_2k,30,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2208.html
+2209,kong-chro-gia-lai,Kong Chro Gia Lai,Gia Lai,District/City,district_2k,20,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2209.html
+2210,krong-pa-gia-lai,Krong Pa Gia Lai,Gia Lai,District/City,district_2k,25,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2210.html
+2211,mang-yang-gia-lai,Mang Yang Gia Lai,Gia Lai,District/City,district_2k,84,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2211.html
+2212,phu-thien-gia-lai,Phu Thien Gia Lai,Gia Lai,District/City,district_2k,29,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2212.html
+2213,pleiku-gia-lai,Pleiku Gia Lai,Gia Lai,District/City,district_2k,197,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2213.html
+2215,bac-quang-ha-giang,Bac Quang Ha Giang,Hà Giang,District/City,district_2k,8,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2215.html
+2216,dong-van-ha-giang,Dong Van Ha Giang,Hà Giang,District/City,district_2k,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2216.html
+2217,ha-giang-ha-giang,Ha Giang Ha Giang,Hà Giang,District/City,district_2k,65,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2217.html
+2219,meo-vac-ha-giang,Meo Vac Ha Giang,Hà Giang,District/City,district_2k,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2219.html
+2222,vi-xuyen-ha-giang,Vi Xuyen Ha Giang,Hà Giang,District/City,district_2k,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2222.html
+2223,xin-man-ha-giang,Xin Man Ha Giang,Hà Giang,District/City,district_2k,3,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2223.html
+2225,binh-luc-ha-nam,Binh Luc Ha Nam,Hà Nam,District/City,district_2k,18,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2225.html
+2226,duy-tien-ha-nam,Duy Tien Ha Nam,Hà Nam,District/City,district_2k,30,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2226.html
+2227,kim-bang-ha-nam,Kim Bang Ha Nam,Hà Nam,District/City,district_2k,11,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2227.html
+2228,ly-nhan-ha-nam,Ly Nhan Ha Nam,Hà Nam,District/City,district_2k,7,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2228.html
+2229,phu-ly-ha-nam,Phu Ly Ha Nam,Hà Nam,District/City,district_2k,114,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2229.html
+2230,thanh-liem-ha-nam,Thanh Liem Ha Nam,Hà Nam,District/City,district_2k,47,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2230.html
+2231,ba-dinh-ha-noi,Ba Dinh Ha Noi,Hà Nội,District/City,district_2k,110,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2231.html
+2232,ba-vi-ha-noi,Ba Vi Ha Noi,Hà Nội,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2232.html
+2233,cau-giay-ha-noi,Cau Giay Ha Noi,Hà Nội,District/City,district_2k,159,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2233.html
+2234,chuong-my-ha-noi,Chuong My Ha Noi,Hà Nội,District/City,district_2k,10,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2234.html
+2235,dan-phuong-ha-noi,Dan Phuong Ha Noi,Hà Nội,District/City,district_2k,8,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2235.html
+2236,dong-anh-ha-noi,Dong Anh Ha Noi,Hà Nội,District/City,district_2k,46,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2236.html
+2237,dong-da-ha-noi,Dong Da Ha Noi,Hà Nội,District/City,district_2k,118,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2237.html
+2238,gia-lam-ha-noi,Gia Lam Ha Noi,Hà Nội,District/City,district_2k,60,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2238.html
+2239,long-thanh-dong-nai,Long Thanh Dong Nai,Đồng Nai,District/City,district_2k,200,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2239.html
+2240,hai-ba-trung-ha-noi,Hai Ba Trung Ha Noi,Hà Nội,District/City,district_2k,138,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2240.html
+2241,tan-phu-dong-nai,Tan Phu Dong Nai,Đồng Nai,District/City,district_2k,115,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2241.html
+2242,hoan-kiem-ha-noi,Hoan Kiem Ha Noi,Hà Nội,District/City,district_2k,131,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2242.html
+2243,hoang-mai-ha-noi,Hoang Mai Ha Noi,Hà Nội,District/City,district_2k,222,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2243.html
+2244,long-bien-ha-noi,Long Bien Ha Noi,Hà Nội,District/City,district_2k,109,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2244.html
+2245,me-linh-ha-noi,Me Linh Ha Noi,Hà Nội,District/City,district_2k,23,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2245.html
+2248,phuc-tho-ha-noi,Phuc Tho Ha Noi,Hà Nội,District/City,district_2k,8,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2248.html
+2250,soc-son-ha-noi,Soc Son Ha Noi,Hà Nội,District/City,district_2k,146,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2250.html
+2251,son-tay-ha-noi,Son Tay Ha Noi,Hà Nội,District/City,district_2k,19,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2251.html
+2252,tay-ho-ha-noi,Tay Ho Ha Noi,Hà Nội,District/City,district_2k,105,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2252.html
+2255,tan-hong-dong-thap,Tan Hong Dong Thap,Đồng Tháp,District/City,district_2k,11,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2255.html
+2256,thanh-binh-dong-thap,Thanh Binh Dong Thap,Đồng Tháp,District/City,district_2k,9,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2256.html
+2257,thuong-tin-ha-noi,Thuong Tin Ha Noi,Hà Nội,District/City,district_2k,34,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2257.html
+2258,tu-liem-ha-noi,Tu Liem Ha Noi,Hà Nội,District/City,district_2k,42,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2258.html
+2259,ung-hoa-ha-noi,Ung Hoa Ha Noi,Hà Nội,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2259.html
+2261,chu-prong-gia-lai,Chu Prong Gia Lai,Gia Lai,District/City,district_2k,87,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2261.html
+2262,cam-xuyen-ha-tinh,Cam Xuyen Ha Tinh,Hà Tĩnh,District/City,district_2k,79,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2262.html
+2263,duc-tho-ha-tinh,Duc Tho Ha Tinh,Hà Tĩnh,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2263.html
+2264,ha-tinh-ha-tinh,Ha Tinh Ha Tinh,Hà Tĩnh,District/City,district_2k,153,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2264.html
+2265,hong-linh-ha-tinh,Hong Linh Ha Tinh,Hà Tĩnh,District/City,district_2k,73,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2265.html
+2266,huong-khe-ha-tinh,Huong Khe Ha Tinh,Hà Tĩnh,District/City,district_2k,11,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2266.html
+2267,huong-son-ha-tinh,Huong Son Ha Tinh,Hà Tĩnh,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2267.html
+2269,loc-ha-ha-tinh,Loc Ha Ha Tinh,Hà Tĩnh,District/City,district_2k,18,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2269.html
+2270,nghi-xuan-ha-tinh,Nghi Xuan Ha Tinh,Hà Tĩnh,District/City,district_2k,50,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2270.html
+2271,thach-ha-ha-tinh,Thach Ha Ha Tinh,Hà Tĩnh,District/City,district_2k,84,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2271.html
+2272,vu-quang-ha-tinh,Vu Quang Ha Tinh,Hà Tĩnh,District/City,district_2k,11,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2272.html
+2273,binh-giang-hai-duong,Binh Giang Hai Duong,Hải Dương,District/City,district_2k,28,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2273.html
+2274,cam-giang-hai-duong,Cam Giang Hai Duong,Hải Dương,District/City,district_2k,10,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2274.html
+2275,chi-linh-hai-duong,Chi Linh Hai Duong,Hải Dương,District/City,district_2k,39,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2275.html
+2276,gia-loc-hai-duong,Gia Loc Hai Duong,Hải Dương,District/City,district_2k,28,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2276.html
+2277,hai-duong-hai-duong,Hai Duong Hai Duong,Hải Dương,District/City,district_2k,54,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2277.html
+2278,kim-thanh-hai-duong,Kim Thanh Hai Duong,Hải Dương,District/City,district_2k,16,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2278.html
+2279,kinh-mon-hai-duong,Kinh Mon Hai Duong,Hải Dương,District/City,district_2k,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2279.html
+2281,ninh-giang-hai-duong,Ninh Giang Hai Duong,Hải Dương,District/City,district_2k,10,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2281.html
+2283,thanh-mien-hai-duong,Thanh Mien Hai Duong,Hải Dương,District/City,district_2k,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2283.html
+2284,tu-ky-hai-duong,Tu Ky Hai Duong,Hải Dương,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2284.html
+2285,an-duong-hai-phong,An Duong Hai Phong,Hải Phòng,District/City,district_2k,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2285.html
+2286,an-lao-hai-phong,An Lao Hai Phong,Hải Phòng,District/City,district_2k,37,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2286.html
+2288,cat-hai-hai-phong,Cat Hai Hai Phong,Hải Phòng,District/City,district_2k,36,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2288.html
+2289,duong-kinh-hai-phong,Duong Kinh Hai Phong,Hải Phòng,District/City,district_2k,48,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2289.html
+2290,do-son-hai-phong,Do Son Hai Phong,Hải Phòng,District/City,district_2k,34,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2290.html
+2291,hai-an-hai-phong,Hai An Hai Phong,Hải Phòng,District/City,district_2k,62,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2291.html
+2292,hong-bang-hai-phong,Hong Bang Hai Phong,Hải Phòng,District/City,district_2k,90,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2292.html
+2293,kien-an-hai-phong,Kien An Hai Phong,Hải Phòng,District/City,district_2k,26,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2293.html
+2294,kien-thuy-hai-phong,Kien Thuy Hai Phong,Hải Phòng,District/City,district_2k,23,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2294.html
+2295,le-chan-hai-phong,Le Chan Hai Phong,Hải Phòng,District/City,district_2k,56,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2295.html
+2296,ngo-quyen-hai-phong,Ngo Quyen Hai Phong,Hải Phòng,District/City,district_2k,20,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2296.html
+2297,thuy-nguyen-hai-phong,Thuy Nguyen Hai Phong,Hải Phòng,District/City,district_2k,28,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2297.html
+2299,vinh-bao-hai-phong,Vinh Bao Hai Phong,Hải Phòng,District/City,district_2k,40,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2299.html
+2300,ha-dong-ha-noi,Ha Dong Ha Noi,Hà Nội,District/City,district_2k,131,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2300.html
+2302,hoai-duc-ha-noi,Hoai Duc Ha Noi,Hà Nội,District/City,district_2k,23,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2302.html
+2303,thi-xa-long-my-hau-giang,Thi Xa Long My Hau Giang,Hậu Giang,District/City,district_2k,15,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2303.html
+2304,nga-bay-hau-giang,Nga Bay Hau Giang,Hậu Giang,District/City,district_2k,93,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2304.html
+2305,phung-hiep-hau-giang,Phung Hiep Hau Giang,Hậu Giang,District/City,district_2k,82,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2305.html
+2306,vi-thanh-hau-giang,Vi Thanh Hau Giang,Hậu Giang,District/City,district_2k,11,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2306.html
+2307,vi-thuy-hau-giang,Vi Thuy Hau Giang,Hậu Giang,District/City,district_2k,33,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2307.html
+2309,binh-chanh-sai-gon,Binh Chanh Sai Gon,TP Hồ Chí Minh,District/City,district_2k,159,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2309.html
+2310,binh-tan-sai-gon,Binh Tan Sai Gon,TP Hồ Chí Minh,District/City,district_2k,259,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2310.html
+2311,binh-thanh-sai-gon,Binh Thanh Sai Gon,TP Hồ Chí Minh,District/City,district_2k,285,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2311.html
+2313,cu-chi-sai-gon,Cu Chi Sai Gon,TP Hồ Chí Minh,District/City,district_2k,90,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2313.html
+2314,go-vap-sai-gon,Go Vap Sai Gon,TP Hồ Chí Minh,District/City,district_2k,148,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2314.html
+2315,hoc-mon-sai-gon,Hoc Mon Sai Gon,TP Hồ Chí Minh,District/City,district_2k,235,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2315.html
+2316,thanh-tri-ha-noi,Thanh Tri Ha Noi,Hà Nội,District/City,district_2k,80,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2316.html
+2317,thanh-xuan-ha-noi,Thanh Xuan Ha Noi,Hà Nội,District/City,district_2k,142,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2317.html
+2319,quan-2-sai-gon,Quan 2 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,84,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2319.html
+2320,quan-3-sai-gon,Quan 3 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,206,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2320.html
+2321,can-loc-ha-tinh,Can Loc Ha Tinh,Hà Tĩnh,District/City,district_2k,60,7,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2321.html
+2322,quan-5-sai-gon,Quan 5 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,231,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2322.html
+2323,quan-6-sai-gon,Quan 6 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,199,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2323.html
+2324,quan-7-sai-gon,Quan 7 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,119,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2324.html
+2325,quan-8-sai-gon,Quan 8 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,124,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2325.html
+2326,quan-9-sai-gon,Quan 9 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,247,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2326.html
+2327,quan-10-sai-gon,Quan 10 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,235,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2327.html
+2328,thi-xa-ky-anh-ha-tinh,Thi Xa Ky Anh Ha Tinh,Hà Tĩnh,District/City,district_2k,71,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2328.html
+2329,quan-12-sai-gon,Quan 12 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,309,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2329.html
+2330,tan-binh-sai-gon,Tan Binh Sai Gon,TP Hồ Chí Minh,District/City,district_2k,235,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2330.html
+2331,tan-phu-sai-gon,Tan Phu Sai Gon,TP Hồ Chí Minh,District/City,district_2k,155,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2331.html
+2332,thu-duc-sai-gon,Thu Duc Sai Gon,TP Hồ Chí Minh,District/City,district_2k,323,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2332.html
+2333,cao-phong-hoa-binh,Cao Phong Hoa Binh,Hòa Bình,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2333.html
+2335,hoa-binh-hoa-binh,Hoa Binh Hoa Binh,Hòa Bình,District/City,district_2k,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2335.html
+2336,kim-boi-hoa-binh,Kim Boi Hoa Binh,Hòa Bình,District/City,district_2k,4,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2336.html
+2339,lac-thuy-hoa-binh,Lac Thuy Hoa Binh,Hòa Bình,District/City,district_2k,3,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2339.html
+2341,mai-chau-hoa-binh,Mai Chau Hoa Binh,Hòa Bình,District/City,district_2k,14,4,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2341.html
+2345,hung-yen-hung-yen,Hung Yen Hung Yen,Hưng Yên,District/City,district_2k,49,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2345.html
+2348,my-hao-hung-yen,My Hao Hung Yen,Hưng Yên,District/City,district_2k,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2348.html
+2349,phu-cu-hung-yen,Phu Cu Hung Yen,Hưng Yên,District/City,district_2k,4,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2349.html
+2350,tien-lu-hung-yen,Tien Lu Hung Yen,Hưng Yên,District/City,district_2k,25,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2350.html
+2351,van-giang-hung-yen,Van Giang Hung Yen,Hưng Yên,District/City,district_2k,8,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2351.html
+2352,van-lam-hung-yen,Van Lam Hung Yen,Hưng Yên,District/City,district_2k,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2352.html
+2353,yen-my-hung-yen,Yen My Hung Yen,Hưng Yên,District/City,district_2k,3,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2353.html
+2354,cam-lam-khanh-hoa,Cam Lam Khanh Hoa,Khánh Hòa,District/City,district_2k,213,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2354.html
+2355,cam-ranh-khanh-hoa,Cam Ranh Khanh Hoa,Khánh Hòa,District/City,district_2k,230,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2355.html
+2356,dien-khanh-khanh-hoa,Dien Khanh Khanh Hoa,Khánh Hòa,District/City,district_2k,229,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2356.html
+2357,khanh-son-khanh-hoa,Khanh Son Khanh Hoa,Khánh Hòa,District/City,district_2k,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2357.html
+2358,khanh-vinh-khanh-hoa,Khanh Vinh Khanh Hoa,Khánh Hòa,District/City,district_2k,20,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2358.html
+2359,nha-trang-khanh-hoa,Nha Trang Khanh Hoa,Khánh Hòa,District/City,district_2k,288,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2359.html
+2360,ninh-hoa-khanh-hoa,Ninh Hoa Khanh Hoa,Khánh Hòa,District/City,district_2k,192,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2360.html
+2361,chau-thanh-a-hau-giang,Chau Thanh A Hau Giang,Hậu Giang,District/City,district_2k,72,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2361.html
+2362,van-ninh-khanh-hoa,Van Ninh Khanh Hoa,Khánh Hòa,District/City,district_2k,181,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2362.html
+2363,an-bien-kien-giang,An Bien Kien Giang,Kiên Giang,District/City,district_2k,50,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2363.html
+2364,an-minh-kien-giang,An Minh Kien Giang,Kiên Giang,District/City,district_2k,34,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2364.html
+2365,chau-thanh-kien-giang,Chau Thanh Kien Giang,Kiên Giang,District/City,district_2k,121,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2365.html
+2366,giang-thanh-kien-giang,Giang Thanh Kien Giang,Kiên Giang,District/City,district_2k,40,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2366.html
+2367,giong-rieng-kien-giang,Giong Rieng Kien Giang,Kiên Giang,District/City,district_2k,79,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2367.html
+2368,go-quao-kien-giang,Go Quao Kien Giang,Kiên Giang,District/City,district_2k,41,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2368.html
+2369,ha-tien-kien-giang,Ha Tien Kien Giang,Kiên Giang,District/City,district_2k,132,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2369.html
+2370,hon-dat-kien-giang,Hon Dat Kien Giang,Kiên Giang,District/City,district_2k,118,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2370.html
+2372,kien-luong-kien-giang,Kien Luong Kien Giang,Kiên Giang,District/City,district_2k,118,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2372.html
+2373,phu-quoc-kien-giang,Phu Quoc Kien Giang,Kiên Giang,District/City,district_2k,54,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2373.html
+2374,nha-be-sai-gon,Nha Be Sai Gon,TP Hồ Chí Minh,District/City,district_2k,13,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2374.html
+2375,phu-nhuan-sai-gon,Phu Nhuan Sai Gon,TP Hồ Chí Minh,District/City,district_2k,136,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2375.html
+2376,quan-1-sai-gon,Quan 1 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,226,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2376.html
+2377,vinh-thuan-kien-giang,Vinh Thuan Kien Giang,Kiên Giang,District/City,district_2k,46,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2377.html
+2378,dak-glei-kon-tum,Dak Glei Kon Tum,Kon Tum,District/City,district_2k,36,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2378.html
+2379,quan-4-sai-gon,Quan 4 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,103,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2379.html
+2380,dak-to-kon-tum,Dak To Kon Tum,Kon Tum,District/City,district_2k,100,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2380.html
+2381,bac-lieu-bac-lieu,Bac Lieu Bac Lieu,Bạc Liêu,District/City,district_2k,77,129,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2381.html
+2382,kon-ray-kon-tum,Kon Ray Kon Tum,Kon Tum,District/City,district_2k,20,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2382.html
+2383,kon-tum-kon-tum,Kon Tum Kon Tum,Kon Tum,District/City,district_2k,152,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2383.html
+2384,ngoc-hoi-kon-tum,Ngoc Hoi Kon Tum,Kon Tum,District/City,district_2k,90,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2384.html
+2385,sa-thay-kon-tum,Sa Thay Kon Tum,Kon Tum,District/City,district_2k,43,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2385.html
+2386,quan-11-sai-gon,Quan 11 Sai Gon,TP Hồ Chí Minh,District/City,district_2k,159,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2386.html
+2387,lai-chau-lai-chau,Lai Chau Lai Chau,Lai Châu,District/City,district_2k,4,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2387.html
+2392,tam-duong-lai-chau,Tam Duong Lai Chau,Lai Châu,District/City,district_2k,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2392.html
+2394,than-uyen-lai-chau,Than Uyen Lai Chau,Lai Châu,District/City,district_2k,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2394.html
+2395,bao-lam-lam-dong,Bao Lam Lam Dong,Lâm Đồng,District/City,district_2k,135,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2395.html
+2396,bao-loc-lam-dong,Bao Loc Lam Dong,Lâm Đồng,District/City,district_2k,168,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2396.html
+2397,cat-tien-lam-dong,Cat Tien Lam Dong,Lâm Đồng,District/City,district_2k,26,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2397.html
+2398,di-linh-lam-dong,Di Linh Lam Dong,Lâm Đồng,District/City,district_2k,149,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2398.html
+2399,da-lat-lam-dong,Da Lat Lam Dong,Lâm Đồng,District/City,district_2k,199,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2399.html
+2400,da-huoai-lam-dong,Da Huoai Lam Dong,Lâm Đồng,District/City,district_2k,138,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2400.html
+2401,gia-rai-bac-lieu,Gia Rai Bac Lieu,Bạc Liêu,District/City,district_2k,26,95,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2401.html
+2402,dam-rong-lam-dong,Dam Rong Lam Dong,Lâm Đồng,District/City,district_2k,16,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2402.html
+2404,duc-trong-lam-dong,Duc Trong Lam Dong,Lâm Đồng,District/City,district_2k,189,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2404.html
+2405,lac-duong-lam-dong,Lac Duong Lam Dong,Lâm Đồng,District/City,district_2k,26,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2405.html
+2406,lam-ha-lam-dong,Lam Ha Lam Dong,Lâm Đồng,District/City,district_2k,45,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2406.html
+2407,bac-son-lang-son,Bac Son Lang Son,Lạng Sơn,District/City,district_2k,7,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2407.html
+2408,binh-gia-lang-son,Binh Gia Lang Son,Lạng Sơn,District/City,district_2k,7,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2408.html
+2409,cao-loc-lang-son,Cao Loc Lang Son,Lạng Sơn,District/City,district_2k,31,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2409.html
+2412,huu-lung-lang-son,Huu Lung Lang Son,Lạng Sơn,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2412.html
+2413,lang-son-lang-son,Lang Son Lang Son,Lạng Sơn,District/City,district_2k,24,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2413.html
+2417,van-quan-lang-son,Van Quan Lang Son,Lạng Sơn,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2417.html
+2418,bao-thang-lao-cai,Bao Thang Lao Cai,Lào Cai,District/City,district_2k,47,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2418.html
+2420,bat-xat-lao-cai,Bat Xat Lao Cai,Lào Cai,District/City,district_2k,33,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2420.html
+2421,hong-dan-bac-lieu,Hong Dan Bac Lieu,Bạc Liêu,District/City,district_2k,13,26,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2421.html
+2422,lao-cai-lao-cai,Lao Cai Lao Cai,Lào Cai,District/City,district_2k,77,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2422.html
+2424,sa-pa-lao-cai,Sa Pa Lao Cai,Lào Cai,District/City,district_2k,99,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2424.html
+2427,ben-luc-long-an,Ben Luc Long An,Long An,District/City,district_2k,171,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2427.html
+2431,phuoc-long-bac-lieu,Phuoc Long Bac Lieu,Bạc Liêu,District/City,district_2k,13,64,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2431.html
+2432,rach-gia-kien-giang,Rach Gia Kien Giang,Kiên Giang,District/City,district_2k,128,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2432.html
+2433,tan-hiep-kien-giang,Tan Hiep Kien Giang,Kiên Giang,District/City,district_2k,84,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2433.html
+2434,u-minh-thuong-kien-giang,U Minh Thuong Kien Giang,Kiên Giang,District/City,district_2k,25,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2434.html
+2435,tan-an-long-an,Tan An Long An,Long An,District/City,district_2k,167,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2435.html
+2437,dak-ha-kon-tum,Dak Ha Kon Tum,Kon Tum,District/City,district_2k,97,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2437.html
+2439,thanh-hoa-long-an,Thanh Hoa Long An,Long An,District/City,district_2k,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2439.html
+2440,thu-thua-long-an,Thu Thua Long An,Long An,District/City,district_2k,28,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2440.html
+2442,giao-thuy-nam-dinh,Giao Thuy Nam Dinh,Nam Định,District/City,district_2k,19,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2442.html
+2443,hai-hau-nam-dinh,Hai Hau Nam Dinh,Nam Định,District/City,district_2k,28,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2443.html
+2445,nam-dinh-nam-dinh,Nam Dinh Nam Dinh,Nam Định,District/City,district_2k,82,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2445.html
+2446,nam-truc-nam-dinh,Nam Truc Nam Dinh,Nam Định,District/City,district_2k,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2446.html
+2448,truc-ninh-nam-dinh,Truc Ninh Nam Dinh,Nam Định,District/City,district_2k,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2448.html
+2450,xuan-truong-nam-dinh,Xuan Truong Nam Dinh,Nam Định,District/City,district_2k,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2450.html
+2451,bac-ninh-bac-ninh,Bac Ninh Bac Ninh,Bắc Ninh,District/City,district_2k,15,76,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2451.html
+2452,anh-son-nghe-an,Anh Son Nghe An,Nghệ An,District/City,district_2k,33,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2452.html
+2453,con-cuong-nghe-an,Con Cuong Nghe An,Nghệ An,District/City,district_2k,36,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2453.html
+2454,cua-lo-nghe-an,Cua Lo Nghe An,Nghệ An,District/City,district_2k,35,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2454.html
+2455,dien-chau-nghe-an,Dien Chau Nghe An,Nghệ An,District/City,district_2k,78,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2455.html
+2456,do-luong-nghe-an,Do Luong Nghe An,Nghệ An,District/City,district_2k,53,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2456.html
+2457,hung-nguyen-nghe-an,Hung Nguyen Nghe An,Nghệ An,District/City,district_2k,82,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2457.html
+2459,nam-dan-nghe-an,Nam Dan Nghe An,Nghệ An,District/City,district_2k,34,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2459.html
+2460,nghi-loc-nghe-an,Nghi Loc Nghe An,Nghệ An,District/City,district_2k,50,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2460.html
+2461,nghia-dan-nghe-an,Nghia Dan Nghe An,Nghệ An,District/City,district_2k,8,5,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2461.html
+2465,quynh-luu-nghe-an,Quynh Luu Nghe An,Nghệ An,District/City,district_2k,78,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2465.html
+2466,tan-ky-nghe-an,Tan Ky Nghe An,Nghệ An,District/City,district_2k,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2466.html
+2467,thai-hoa-nghe-an,Thai Hoa Nghe An,Nghệ An,District/City,district_2k,8,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2467.html
+2468,thanh-chuong-nghe-an,Thanh Chuong Nghe An,Nghệ An,District/City,district_2k,33,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2468.html
+2470,vinh-nghe-an,Vinh Nghe An,Nghệ An,District/City,district_2k,158,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2470.html
+2471,yen-thanh-nghe-an,Yen Thanh Nghe An,Nghệ An,District/City,district_2k,14,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2471.html
+2472,gia-vien-ninh-binh,Gia Vien Ninh Binh,Ninh Bình,District/City,district_2k,57,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2472.html
+2473,hoa-lu-ninh-binh,Hoa Lu Ninh Binh,Ninh Bình,District/City,district_2k,91,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2473.html
+2474,kim-son-ninh-binh,Kim Son Ninh Binh,Ninh Bình,District/City,district_2k,15,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2474.html
+2475,nho-quan-ninh-binh,Nho Quan Ninh Binh,Ninh Bình,District/City,district_2k,16,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2475.html
+2476,ninh-binh-ninh-binh,Ninh Binh Ninh Binh,Ninh Bình,District/City,district_2k,168,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2476.html
+2477,bao-yen-lao-cai,Bao Yen Lao Cai,Lào Cai,District/City,district_2k,33,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2477.html
+2478,yen-khanh-ninh-binh,Yen Khanh Ninh Binh,Ninh Bình,District/City,district_2k,37,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2478.html
+2479,yen-mo-ninh-binh,Yen Mo Ninh Binh,Ninh Bình,District/City,district_2k,20,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2479.html
+2480,bac-ai-ninh-thuan,Bac Ai Ninh Thuan,Ninh Thuận,District/City,district_2k,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2480.html
+2481,que-vo-bac-ninh,Que Vo Bac Ninh,Bắc Ninh,District/City,district_2k,99,22,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2481.html
+2482,ninh-phuoc-ninh-thuan,Ninh Phuoc Ninh Thuan,Ninh Thuận,District/City,district_2k,109,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2482.html
+2483,ninh-son-ninh-thuan,Ninh Son Ninh Thuan,Ninh Thuận,District/City,district_2k,48,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2483.html
+2484,phan-rang-thap-cham-ninh-thuan,Phan Rang Thap Cham Ninh Thuan,Ninh Thuận,District/City,district_2k,251,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2484.html
+2485,thuan-bac-ninh-thuan,Thuan Bac Ninh Thuan,Ninh Thuận,District/City,district_2k,95,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2485.html
+2486,thuan-nam-ninh-thuan,Thuan Nam Ninh Thuan,Ninh Thuận,District/City,district_2k,68,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2486.html
+2487,cam-khe-phu-tho,Cam Khe Phu Tho,Phú Thọ,District/City,district_2k,15,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2487.html
+2488,doan-hung-phu-tho,Doan Hung Phu Tho,Phú Thọ,District/City,district_2k,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2488.html
+2489,ha-hoa-phu-tho,Ha Hoa Phu Tho,Phú Thọ,District/City,district_2k,26,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2489.html
+2494,tan-son-phu-tho,Tan Son Phu Tho,Phú Thọ,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2494.html
+2495,tan-thanh-long-an,Tan Thanh Long An,Long An,District/City,district_2k,10,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2495.html
+2496,thanh-son-phu-tho,Thanh Son Phu Tho,Phú Thọ,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2496.html
+2498,viet-tri-phu-tho,Viet Tri Phu Tho,Phú Thọ,District/City,district_2k,65,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2498.html
+2500,dong-hoa-phu-yen,Dong Hoa Phu Yen,Phú Yên,District/City,district_2k,151,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2500.html
+2501,dong-xuan-phu-yen,Dong Xuan Phu Yen,Phú Yên,District/City,district_2k,22,3,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2501.html
+2502,my-loc-nam-dinh,My Loc Nam Dinh,Nam Định,District/City,district_2k,14,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2502.html
+2503,song-cau-phu-yen,Song Cau Phu Yen,Phú Yên,District/City,district_2k,172,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2503.html
+2504,song-hinh-phu-yen,Song Hinh Phu Yen,Phú Yên,District/City,district_2k,122,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2504.html
+2505,son-hoa-phu-yen,Son Hoa Phu Yen,Phú Yên,District/City,district_2k,63,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2505.html
+2506,tay-hoa-phu-yen,Tay Hoa Phu Yen,Phú Yên,District/City,district_2k,83,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2506.html
+2507,tuy-an-phu-yen,Tuy An Phu Yen,Phú Yên,District/City,district_2k,175,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2507.html
+2508,tuy-hoa-phu-yen,Tuy Hoa Phu Yen,Phú Yên,District/City,district_2k,246,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2508.html
+2509,bo-trach-quang-binh,Bo Trach Quang Binh,Quảng Bình,District/City,district_2k,122,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2509.html
+2510,dong-hoi-quang-binh,Dong Hoi Quang Binh,Quảng Bình,District/City,district_2k,219,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2510.html
+2511,le-thuy-quang-binh,Le Thuy Quang Binh,Quảng Bình,District/City,district_2k,119,13,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2511.html
+2512,minh-hoa-quang-binh,Minh Hoa Quang Binh,Quảng Bình,District/City,district_2k,39,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2512.html
+2513,quang-ninh-quang-binh,Quang Ninh Quang Binh,Quảng Bình,District/City,district_2k,53,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2513.html
+2514,quang-trach-quang-binh,Quang Trach Quang Binh,Quảng Bình,District/City,district_2k,113,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2514.html
+2515,tuyen-hoa-quang-binh,Tuyen Hoa Quang Binh,Quảng Bình,District/City,district_2k,18,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2515.html
+2516,bac-tra-my-quang-nam,Bac Tra My Quang Nam,Quảng Nam,District/City,district_2k,40,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2516.html
+2517,duy-xuyen-quang-nam,Duy Xuyen Quang Nam,Quảng Nam,District/City,district_2k,110,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2517.html
+2518,dai-loc-quang-nam,Dai Loc Quang Nam,Quảng Nam,District/City,district_2k,50,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2518.html
+2519,dien-ban-quang-nam,Dien Ban Quang Nam,Quảng Nam,District/City,district_2k,177,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2519.html
+2522,hoi-an-quang-nam,Hoi An Quang Nam,Quảng Nam,District/City,district_2k,166,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2522.html
+2523,nam-giang-quang-nam,Nam Giang Quang Nam,Quảng Nam,District/City,district_2k,53,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2523.html
+2526,nui-thanh-quang-nam,Nui Thanh Quang Nam,Quảng Nam,District/City,district_2k,170,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2526.html
+2527,phu-ninh-quang-nam,Phu Ninh Quang Nam,Quảng Nam,District/City,district_2k,90,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2527.html
+2528,phuoc-son-quang-nam,Phuoc Son Quang Nam,Quảng Nam,District/City,district_2k,71,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2528.html
+2529,que-son-quang-nam,Que Son Quang Nam,Quảng Nam,District/City,district_2k,121,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2529.html
+2530,tam-ky-quang-nam,Tam Ky Quang Nam,Quảng Nam,District/City,district_2k,198,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2530.html
+2532,thang-binh-quang-nam,Thang Binh Quang Nam,Quảng Nam,District/City,district_2k,155,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2532.html
+2534,ba-to-quang-ngai,Ba To Quang Ngai,Quảng Ngãi,District/City,district_2k,9,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2534.html
+2535,tam-diep-ninh-binh,Tam Diep Ninh Binh,Ninh Bình,District/City,district_2k,37,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2535.html
+2536,duc-pho-quang-ngai,Duc Pho Quang Ngai,Quảng Ngãi,District/City,district_2k,161,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2536.html
+2539,mo-duc-quang-ngai,Mo Duc Quang Ngai,Quảng Ngãi,District/City,district_2k,154,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2539.html
+2541,ben-tre-ben-tre,Ben Tre Ben Tre,Bến Tre,District/City,district_2k,216,71,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2541.html
+2542,son-ha-quang-ngai,Son Ha Quang Ngai,Quảng Ngãi,District/City,district_2k,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2542.html
+2544,son-tinh-quang-ngai,Son Tinh Quang Ngai,Quảng Ngãi,District/City,district_2k,169,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2544.html
+2546,tra-bong-quang-ngai,Tra Bong Quang Ngai,Quảng Ngãi,District/City,district_2k,78,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2546.html
+2547,tu-nghia-quang-ngai,Tu Nghia Quang Ngai,Quảng Ngãi,District/City,district_2k,164,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2547.html
+2548,lam-thao-phu-tho,Lam Thao Phu Tho,Phú Thọ,District/City,district_2k,11,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2548.html
+2549,phu-tho-phu-tho,Phu Tho Phu Tho,Phú Thọ,District/City,district_2k,29,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2549.html
+2550,phu-ninh-phu-tho,Phu Ninh Phu Tho,Phú Thọ,District/City,district_2k,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2550.html
+2552,dam-ha-quang-ninh,Dam Ha Quang Ninh,Quảng Ninh,District/City,district_2k,38,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2552.html
+2554,ha-long-quang-ninh,Ha Long Quang Ninh,Quảng Ninh,District/City,district_2k,118,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2554.html
+2555,hai-ha-quang-ninh,Hai Ha Quang Ninh,Quảng Ninh,District/City,district_2k,24,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2555.html
+2556,hoanh-bo-quang-ninh,Hoanh Bo Quang Ninh,Quảng Ninh,District/City,district_2k,11,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2556.html
+2557,mong-cai-quang-ninh,Mong Cai Quang Ninh,Quảng Ninh,District/City,district_2k,47,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2557.html
+2558,quang-yen-quang-ninh,Quang Yen Quang Ninh,Quảng Ninh,District/City,district_2k,43,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2558.html
+2559,tien-yen-quang-ninh,Tien Yen Quang Ninh,Quảng Ninh,District/City,district_2k,39,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2559.html
+2560,phu-hoa-phu-yen,Phu Hoa Phu Yen,Phú Yên,District/City,district_2k,132,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2560.html
+2561,van-don-quang-ninh,Van Don Quang Ninh,Quảng Ninh,District/City,district_2k,107,32,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2561.html
+2562,cam-lo-quang-tri,Cam Lo Quang Tri,Quảng Trị,District/City,district_2k,88,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2562.html
+2564,da-krong-quang-tri,Da Krong Quang Tri,Quảng Trị,District/City,district_2k,16,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2564.html
+2565,dong-ha-quang-tri,Dong Ha Quang Tri,Quảng Trị,District/City,district_2k,243,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2565.html
+2566,gio-linh-quang-tri,Gio Linh Quang Tri,Quảng Trị,District/City,district_2k,120,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2566.html
+2567,hai-lang-quang-tri,Hai Lang Quang Tri,Quảng Trị,District/City,district_2k,116,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2567.html
+2568,huong-hoa-quang-tri,Huong Hoa Quang Tri,Quảng Trị,District/City,district_2k,52,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2568.html
+2569,quang-tri-quang-tri,Quang Tri Quang Tri,Quảng Trị,District/City,district_2k,166,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2569.html
+2570,trieu-phong-quang-tri,Trieu Phong Quang Tri,Quảng Trị,District/City,district_2k,64,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2570.html
+2571,vinh-linh-quang-tri,Vinh Linh Quang Tri,Quảng Trị,District/City,district_2k,125,12,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2571.html
+2572,chau-thanh-soc-trang,Chau Thanh Soc Trang,,Other,district_2k,66,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2572.html
+2574,ke-sach-soc-trang,Ke Sach Soc Trang,,Other,district_2k,19,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2574.html
+2575,long-phu-soc-trang,Long Phu Soc Trang,,Other,district_2k,7,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2575.html
+2576,my-tu-soc-trang,My Tu Soc Trang,,Other,district_2k,7,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2576.html
+2577,my-xuyen-soc-trang,My Xuyen Soc Trang,,Other,district_2k,50,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2577.html
+2578,nga-nam-soc-trang,Nga Nam Soc Trang,,Other,district_2k,32,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2578.html
+2579,soc-trang-soc-trang,Soc Trang Soc Trang,,Other,district_2k,104,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2579.html
+2580,thanh-tri-soc-trang,Thanh Tri Soc Trang,,Other,district_2k,51,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2580.html
+2581,giong-trom-ben-tre,Giong Trom Ben Tre,Bến Tre,District/City,district_2k,25,8,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2581.html
+2583,bac-yen-son-la,Bac Yen Son La,Sơn La,District/City,district_2k,29,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2583.html
+2584,mai-son-son-la,Mai Son Son La,Sơn La,District/City,district_2k,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2584.html
+2585,moc-chau-son-la,Moc Chau Son La,Sơn La,District/City,district_2k,27,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2585.html
+2586,muong-la-son-la,Muong La Son La,Sơn La,District/City,district_2k,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2586.html
+2587,phu-yen-son-la,Phu Yen Son La,Sơn La,District/City,district_2k,10,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2587.html
+2588,quynh-nhai-son-la,Quynh Nhai Son La,Sơn La,District/City,district_2k,4,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2588.html
+2591,son-la-son-la,Son La Son La,Sơn La,District/City,district_2k,5,15,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2591.html
+2592,thuan-chau-son-la,Thuan Chau Son La,Sơn La,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2592.html
+2593,binh-son-quang-ngai,Binh Son Quang Ngai,Quảng Ngãi,District/City,district_2k,179,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2593.html
+2594,ben-cau-tay-ninh,Ben Cau Tay Ninh,Tây Ninh,District/City,district_2k,29,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2594.html
+2595,chau-thanh-tay-ninh,Chau Thanh Tay Ninh,Tây Ninh,District/City,district_2k,9,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2595.html
+2596,duong-minh-chau-tay-ninh,Duong Minh Chau Tay Ninh,Tây Ninh,District/City,district_2k,62,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2596.html
+2597,go-dau-tay-ninh,Go Dau Tay Ninh,Tây Ninh,District/City,district_2k,83,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2597.html
+2598,hoa-thanh-tay-ninh,Hoa Thanh Tay Ninh,Tây Ninh,District/City,district_2k,43,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2598.html
+2599,tan-bien-tay-ninh,Tan Bien Tay Ninh,Tây Ninh,District/City,district_2k,29,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2599.html
+2600,tan-chau-tay-ninh,Tan Chau Tay Ninh,Tây Ninh,District/City,district_2k,51,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2600.html
+2601,tay-ninh-tay-ninh,Tay Ninh Tay Ninh,Tây Ninh,District/City,district_2k,103,45,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2601.html
+2602,trang-bang-tay-ninh,Trang Bang Tay Ninh,Tây Ninh,District/City,district_2k,91,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2602.html
+2603,dong-hung-thai-binh,Dong Hung Thai Binh,Thái Bình,District/City,district_2k,14,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2603.html
+2605,kien-xuong-thai-binh,Kien Xuong Thai Binh,Thái Bình,District/City,district_2k,30,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2605.html
+2608,cam-pha-quang-ninh,Cam Pha Quang Ninh,Quảng Ninh,District/City,district_2k,109,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2608.html
+2609,tien-hai-thai-binh,Tien Hai Thai Binh,Thái Bình,District/City,district_2k,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2609.html
+2610,vu-thu-thai-binh,Vu Thu Thai Binh,Thái Bình,District/City,district_2k,15,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2610.html
+2611,dong-trieu-quang-ninh,Dong Trieu Quang Ninh,Quảng Ninh,District/City,district_2k,37,16,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2611.html
+2612,dinh-hoa-thai-nguyen,Dinh Hoa Thai Nguyen,Thái Nguyên,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2612.html
+2613,dong-hy-thai-nguyen,Dong Hy Thai Nguyen,Thái Nguyên,District/City,district_2k,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2613.html
+2614,pho-yen-thai-nguyen,Pho Yen Thai Nguyen,Thái Nguyên,District/City,district_2k,56,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2614.html
+2616,phu-luong-thai-nguyen,Phu Luong Thai Nguyen,Thái Nguyên,District/City,district_2k,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2616.html
+2617,song-cong-thai-nguyen,Song Cong Thai Nguyen,Thái Nguyên,District/City,district_2k,38,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2617.html
+2618,uong-bi-quang-ninh,Uong Bi Quang Ninh,Quảng Ninh,District/City,district_2k,37,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2618.html
+2619,vo-nhai-thai-nguyen,Vo Nhai Thai Nguyen,Thái Nguyên,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2619.html
+2620,ba-thuoc-thanh-hoa,Ba Thuoc Thanh Hoa,Thanh Hóa,District/City,district_2k,7,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2620.html
+2621,bim-son-thanh-hoa,Bim Son Thanh Hoa,Thanh Hóa,District/City,district_2k,42,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2621.html
+2622,cam-thuy-thanh-hoa,Cam Thuy Thanh Hoa,Thanh Hóa,District/City,district_2k,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2622.html
+2623,dong-son-thanh-hoa,Dong Son Thanh Hoa,Thanh Hóa,District/City,district_2k,31,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2623.html
+2624,ha-trung-thanh-hoa,Ha Trung Thanh Hoa,Thanh Hóa,District/City,district_2k,35,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2624.html
+2625,hau-loc-thanh-hoa,Hau Loc Thanh Hoa,Thanh Hóa,District/City,district_2k,13,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2625.html
+2626,hoang-hoa-thanh-hoa,Hoang Hoa Thanh Hoa,Thanh Hóa,District/City,district_2k,40,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2626.html
+2629,nga-son-thanh-hoa,Nga Son Thanh Hoa,Thanh Hóa,District/City,district_2k,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2629.html
+2633,nong-cong-thanh-hoa,Nong Cong Thanh Hoa,Thanh Hóa,District/City,district_2k,15,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2633.html
+2636,quang-xuong-thanh-hoa,Quang Xuong Thanh Hoa,Thanh Hóa,District/City,district_2k,31,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2636.html
+2637,sam-son-thanh-hoa,Sam Son Thanh Hoa,Thanh Hóa,District/City,district_2k,24,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2637.html
+2638,thach-thanh-thanh-hoa,Thach Thanh Thanh Hoa,Thanh Hóa,District/City,district_2k,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2638.html
+2639,thanh-hoa-thanh-hoa,Thanh Hoa Thanh Hoa,Thanh Hóa,District/City,district_2k,178,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2639.html
+2640,thieu-hoa-thanh-hoa,Thieu Hoa Thanh Hoa,Thanh Hóa,District/City,district_2k,28,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2640.html
+2641,hoai-an-binh-dinh,Hoai An Binh Dinh,Bình Định,District/City,district_2k,45,79,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2641.html
+2643,tinh-gia-thanh-hoa,Tinh Gia Thanh Hoa,Thanh Hóa,District/City,district_2k,45,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2643.html
+2644,trieu-son-thanh-hoa,Trieu Son Thanh Hoa,Thanh Hóa,District/City,district_2k,36,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2644.html
+2646,yen-dinh-thanh-hoa,Yen Dinh Thanh Hoa,Thanh Hóa,District/City,district_2k,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2646.html
+2647,hue-thua-thien-hue,Hue Thua Thien Hue,Thừa Thiên Huế,District/City,district_2k,252,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2647.html
+2648,huong-thuy-thua-thien-hue,Huong Thuy Thua Thien Hue,Thừa Thiên Huế,District/City,district_2k,123,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2648.html
+2649,huong-tra-thua-thien-hue,Huong Tra Thua Thien Hue,Thừa Thiên Huế,District/City,district_2k,158,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2649.html
+2651,hoai-nhon-binh-dinh,Hoai Nhon Binh Dinh,Bình Định,District/City,district_2k,3,213,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2651.html
+2652,phong-dien-thua-thien-hue,Phong Dien Thua Thien Hue,Thừa Thiên Huế,District/City,district_2k,99,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2652.html
+2653,phu-loc-thua-thien-hue,Phu Loc Thua Thien Hue,Thừa Thiên Huế,District/City,district_2k,120,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2653.html
+2654,phu-vang-thua-thien-hue,Phu Vang Thua Thien Hue,Thừa Thiên Huế,District/City,district_2k,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2654.html
+2655,quang-dien-thua-thien-hue,Quang Dien Thua Thien Hue,Thừa Thiên Huế,District/City,district_2k,41,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2655.html
+2656,thi-xa-cai-lay-tien-giang,Thi Xa Cai Lay Tien Giang,Tiền Giang,District/City,district_2k,182,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2656.html
+2657,cai-be-tien-giang,Cai Be Tien Giang,Tiền Giang,District/City,district_2k,165,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2657.html
+2658,chau-thanh-tien-giang,Chau Thanh Tien Giang,Tiền Giang,District/City,district_2k,160,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2658.html
+2660,go-cong-tien-giang,Go Cong Tien Giang,Tiền Giang,District/City,district_2k,4,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2660.html
+2663,my-tho-tien-giang,My Tho Tien Giang,Tiền Giang,District/City,district_2k,177,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2663.html
+2664,quynh-phu-thai-binh,Quynh Phu Thai Binh,Thái Bình,District/City,district_2k,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2664.html
+2665,thai-binh-thai-binh,Thai Binh Thai Binh,Thái Bình,District/City,district_2k,65,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2665.html
+2666,thai-thuy-thai-binh,Thai Thuy Thai Binh,Thái Bình,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2666.html
+2667,cau-ke-tra-vinh,Cau Ke Tra Vinh,Trà Vinh,District/City,district_2k,22,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2667.html
+2668,cau-ngang-tra-vinh,Cau Ngang Tra Vinh,Trà Vinh,District/City,district_2k,57,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2668.html
+2669,dai-tu-thai-nguyen,Dai Tu Thai Nguyen,Thái Nguyên,District/City,district_2k,4,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2669.html
+2670,thi-xa-duyen-hai-tra-vinh,Thi Xa Duyen Hai Tra Vinh,Trà Vinh,District/City,district_2k,52,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2670.html
+2671,phu-my-binh-dinh,Phu My Binh Dinh,Bình Định,District/City,district_2k,26,212,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2671.html
+2672,tra-cu-tra-vinh,Tra Cu Tra Vinh,Trà Vinh,District/City,district_2k,27,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2672.html
+2673,tra-vinh-tra-vinh,Tra Vinh Tra Vinh,Trà Vinh,District/City,district_2k,57,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2673.html
+2674,chiem-hoa-tuyen-quang,Chiem Hoa Tuyen Quang,Tuyên Quang,District/City,district_2k,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2674.html
+2675,ham-yen-tuyen-quang,Ham Yen Tuyen Quang,Tuyên Quang,District/City,district_2k,8,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2675.html
+2676,thai-nguyen-thai-nguyen,Thai Nguyen Thai Nguyen,Thái Nguyên,District/City,district_2k,85,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2676.html
+2677,na-hang-tuyen-quang,Na Hang Tuyen Quang,Tuyên Quang,District/City,district_2k,6,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2677.html
+2679,tuyen-quang-tuyen-quang,Tuyen Quang Tuyen Quang,Tuyên Quang,District/City,district_2k,15,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2679.html
+2681,quy-nhon-binh-dinh,Quy Nhon Binh Dinh,Bình Định,District/City,district_2k,67,278,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2681.html
+2683,long-ho-vinh-long,Long Ho Vinh Long,Vĩnh Long,District/City,district_2k,72,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2683.html
+2685,tam-binh-vinh-long,Tam Binh Vinh Long,Vĩnh Long,District/City,district_2k,66,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2685.html
+2687,vinh-long-vinh-long,Vinh Long Vinh Long,Vĩnh Long,District/City,district_2k,172,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2687.html
+2688,vung-liem-vinh-long,Vung Liem Vinh Long,Vĩnh Long,District/City,district_2k,23,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2688.html
+2689,binh-xuyen-vinh-phuc,Binh Xuyen Vinh Phuc,Vĩnh Phúc,District/City,district_2k,9,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2689.html
+2690,lap-thach-vinh-phuc,Lap Thach Vinh Phuc,Vĩnh Phúc,District/City,district_2k,16,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2690.html
+2691,tay-son-binh-dinh,Tay Son Binh Dinh,Bình Định,District/City,district_2k,22,103,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2691.html
+2693,tam-duong-vinh-phuc,Tam Duong Vinh Phuc,Vĩnh Phúc,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2693.html
+2694,tam-dao-vinh-phuc,Tam Dao Vinh Phuc,Vĩnh Phúc,District/City,district_2k,24,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2694.html
+2695,vinh-tuong-vinh-phuc,Vinh Tuong Vinh Phuc,Vĩnh Phúc,District/City,district_2k,15,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2695.html
+2696,vinh-yen-vinh-phuc,Vinh Yen Vinh Phuc,Vĩnh Phúc,District/City,district_2k,50,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2696.html
+2699,mu-cang-chai-yen-bai,Mu Cang Chai Yen Bai,Yên Bái,District/City,district_2k,2,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2699.html
+2704,van-yen-yen-bai,Van Yen Yen Bai,Yên Bái,District/City,district_2k,18,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2704.html
+2705,yen-bai-yen-bai,Yen Bai Yen Bai,Yên Bái,District/City,district_2k,15,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2705.html
+2707,mui-ne-binh-thuan,Mui Ne Binh Thuan,Bình Thuận,District/City,district_2k,64,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2707.html
+2723,tan-phuoc-tien-giang,Tan Phuoc Tien Giang,Tiền Giang,District/City,district_2k,19,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2723.html
+2724,cang-long-tra-vinh,Cang Long Tra Vinh,Trà Vinh,District/City,district_2k,47,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2724.html
+2727,chau-thanh-tra-vinh,Chau Thanh Tra Vinh,Trà Vinh,District/City,district_2k,47,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2727.html
+2734,lam-binh-tuyen-quang,Lam Binh Tuyen Quang,Tuyên Quang,District/City,district_2k,3,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2734.html
+2765,ben-xe-mien-dong,Ben Xe Mien Dong,,Bus Terminal,district_2k,163,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2765.html
+2767,ben-xe-trung-tam-da-nang,Ben Xe Trung Tam Da Nang,Đà Nẵng,Bus Terminal,district_2k,184,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2767.html
+2768,ben-xe-mien-tay,Ben Xe Mien Tay,,Bus Terminal,district_2k,136,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2768.html
+2785,ben-xe-giap-bat,Ben Xe Giap Bat,,Bus Terminal,district_2k,61,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2785.html
+2786,ben-xe-my-dinh,Ben Xe My Dinh,,Bus Terminal,district_2k,113,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2786.html
+2803,ben-xe-nuoc-ngam,Ben Xe Nuoc Ngam,,Bus Terminal,district_2k,121,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2803.html
+2818,ben-xe-an-suong,Ben Xe An Suong,,Bus Terminal,district_2k,138,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2818.html
+2876,ben-xe-can-tho,Ben Xe Can Tho,Cần Thơ,Bus Terminal,district_2k,13,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2876.html
+2930,ben-xe-gia-lam,Ben Xe Gia Lam,,Bus Terminal,district_2k,14,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2930.html
+2966,ben-xe-yen-nghia,Ben Xe Yen Nghia,,Bus Terminal,district_2k,27,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2966.html
+2968,ben-xe-khach-da-nang,Ben Xe Khach Da Nang,Đà Nẵng,Bus Terminal,district_2k,54,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2968.html
+2984,ben-xe-tau-can-tho,Ben Xe Tau Can Tho,Cần Thơ,Bus Terminal,district_2k,4,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2984.html
+2989,ben-xe-khach-phia-nam-da-nang,Ben Xe Khach Phia Nam Da Nang,Đà Nẵng,Bus Terminal,district_2k,26,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2989.html
+21404,ben-xe-bac-vinh,Ben Xe Bac Vinh,,Bus Terminal,district_20k,11,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t21404.html
+21694,da-nang-da-nang,Da Nang Da Nang,Đà Nẵng,District/City,district_20k,110,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t21694.html
+149118,phnom-penh,Phnom Penh,,Cambodia,other,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t149118.html
+149120,prey-veng,Prey Veng,,Cambodia,other,7,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t149120.html
+149126,svay-rieng,Svay Rieng,,Cambodia,other,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t149126.html
+213001,thap-muoi-dong-thap,Thap Muoi Dong Thap,Đồng Tháp,District/City,other,20,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t213001.html
+228019,bac-tan-uyen-binh-duong,Bac Tan Uyen Binh Duong,Bình Dương,District/City,other,73,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t228019.html
+228020,bau-bang-binh-duong,Bau Bang Binh Duong,Bình Dương,District/City,other,130,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t228020.html
+228021,phu-rieng-binh-phuoc,Phu Rieng Binh Phuoc,Bình Phước,District/City,other,64,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t228021.html
+228023,bac-tu-liem-ha-noi,Bac Tu Liem Ha Noi,Hà Nội,District/City,other,122,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t228023.html
+228024,nam-tu-liem-ha-noi,Nam Tu Liem Ha Noi,Hà Nội,District/City,other,199,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t228024.html
+228025,huyen-ky-anh-ha-tinh,Huyen Ky Anh Ha Tinh,Hà Tĩnh,District/City,other,38,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t228025.html
+228028,hoang-mai-nghe-an,Hoang Mai Nghe An,Nghệ An,District/City,other,31,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t228028.html
+228029,ba-don-quang-binh,Ba Don Quang Binh,Quảng Bình,District/City,other,77,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t228029.html
+228031,huyen-cai-lay-tien-giang,Huyen Cai Lay Tien Giang,Tiền Giang,District/City,other,9,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t228031.html
+228284,san-bay-tan-son-nhat,San Bay Tan Son Nhat,,Airport,other,82,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t228284.html
+228438,thi-tran-mang-den,Thi Tran Mang Den,,Other,other,44,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t228438.html
+249242,prampi-makara-phnom-penh,Prampi Makara Phnom Penh,,Cambodia,other,7,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t249242.html
+249275,peam-ro-prey-veng,Peam Ro Prey Veng,,Cambodia,other,7,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t249275.html
+249581,phnom-penh-phnom-penh,Phnom Penh Phnom Penh,,Cambodia,other,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t249581.html
+249589,svay-rieng-svay-rieng,Svay Rieng Svay Rieng,,Cambodia,other,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t249589.html
+2102188,san-bay-noi-bai,San Bay Noi Bai,,Airport,other,71,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2102188.html
+2102376,nga-ba-tri-an,Nga Ba Tri An,,Other,other,43,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2102376.html
+2112068,san-bay-lien-khuong,San Bay Lien Khuong,,Airport,other,33,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2112068.html
+2114237,phan-ri-binh-thuan,Phan Ri Binh Thuan,Bình Thuận,District/City,other,124,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2114237.html
+2114238,lien-huong-binh-thuan,Lien Huong Binh Thuan,Bình Thuận,District/City,other,21,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2114238.html
+2114239,coco-beach-binh-thuan,Coco Beach Binh Thuan,Bình Thuận,District/City,other,19,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2114239.html
+2114248,cat-ba-hai-phong,Cat Ba Hai Phong,Hải Phòng,District/City,other,19,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2114248.html
+2114250,vinh-lang-co-thua-thien-hue,Vinh Lang Co Thua Thien Hue,Thừa Thiên Huế,District/City,other,40,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2114250.html
+2114252,bao-ha-lao-cai,Bao Ha Lao Cai,Lào Cai,District/City,other,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2114252.html
+2114254,trang-an-bai-dinh-ninh-binh,Trang An Bai Dinh Ninh Binh,Ninh Bình,District/City,other,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2114254.html
+2114255,tam-coc-bich-dong-ninh-binh,Tam Coc Bich Dong Ninh Binh,Ninh Bình,District/City,other,53,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2114255.html
+2114261,phong-nha-quang-binh,Phong Nha Quang Binh,Quảng Bình,District/City,other,46,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2114261.html
+2114262,nui-ba-den-tay-ninh,Nui Ba Den Tay Ninh,Tây Ninh,District/City,other,47,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2114262.html
+2114266,long-hai-ba-ria-vung-tau,Long Hai Ba Ria Vung Tau,Bà Rịa - Vũng Tàu,District/City,other,60,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2114266.html
+2133906,san-bay-buon-ma-thuot,San Bay Buon Ma Thuot,,Airport,other,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2133906.html
+2135545,san-bay-phu-cat,San Bay Phu Cat,,Airport,other,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2135545.html
+2135547,san-bay-can-tho,San Bay Can Tho,Cần Thơ,Airport,other,10,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2135547.html
+2135548,san-bay-da-nang,San Bay Da Nang,Đà Nẵng,Airport,other,11,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2135548.html
+2135550,san-bay-pleiku,San Bay Pleiku,,Airport,other,10,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2135550.html
+2135552,san-bay-cam-ranh,San Bay Cam Ranh,,Airport,other,49,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2135552.html
+2135554,san-bay-phu-quoc,San Bay Phu Quoc,,Airport,other,47,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2135554.html
+2135555,san-bay-vinh,San Bay Vinh,,Airport,other,18,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2135555.html
+2135556,san-bay-tuy-hoa,San Bay Tuy Hoa,,Airport,other,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2135556.html
+2135559,san-bay-phu-bai,San Bay Phu Bai,,Airport,other,18,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2135559.html
+2136053,den-hung,Den Hung,,Other,other,5,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2136053.html
+2136799,ben-xe-khach-thuong-ly,Ben Xe Khach Thuong Ly,,Bus Terminal,other,35,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2136799.html
+2149325,san-bay-van-don,San Bay Van Don,,Airport,other,43,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2149325.html
+2152755,chua-ba-vang,Chua Ba Vang,,Tourist Attraction,other,19,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2152755.html
+2152756,nui-yen-tu,Nui Yen Tu,,Tourist Attraction,other,21,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2152756.html
+2152760,chua-tam-chuc,Chua Tam Chuc,,Tourist Attraction,other,11,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2152760.html
+2152761,dam-van-long,Dam Van Long,,Other,other,17,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2152761.html
+2153385,ma-da-guoi-doc-quoc-lo-20,Ma Da Guoi Doc Quoc Lo 20,,Other,other,29,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2153385.html
+2153765,nga-ba-ta-hine,Nga Ba Ta Hine,,Other,other,18,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2153765.html
+2155849,pu-luong,Pu Luong,,Other,other,7,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2155849.html
+2156835,ben-tau-cao-toc-rach-gia,Ben Tau Cao Toc Rach Gia,,Bus Terminal,other,35,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2156835.html
+2156837,ho-tram,Ho Tram,,Tourist Attraction,other,12,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2156837.html
+2157631,cau-kinh-rong-may-sapa,Cau Kinh Rong May Sapa,,Other,other,3,0,https://vexere.com/vi-VN/xe-khach-tu-sai-gon-di-x-129t2157631.html

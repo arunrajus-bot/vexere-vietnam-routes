@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "source": "vexere.com",
+    "scraped_date": "2026-04-19",
+    "description": "Vexere bus booking platform - all cities and areas inventory"
+  },
+  "provinces": {
+    "1": {
+      "id": 1,
+      "name": "Hà Nội",
+      "type": "municipality",
+      "slug": "ha-noi",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-ha-noi-129t1.html",
+      "districts": {}
+    },
+    "121": {
+      "id": 121,
+      "name": "Bà Rịa - Vũng Tàu",
+      "type": "province",
+      "slug": "ba-ria-vung-tau",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-ba-ria-vung-tau-129t121.html",
+      "districts": {
+        "2131": {
+          "id": 2131,
+          "name": "Vũng Tàu",
+          "slug": "vung-tau-ba-ria-vung-tau",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-vung-tau-ba-ria-vung-tau-129t2131.html"
+        }
+      }
+    },
+    "124": {
+      "id": 124,
+      "name": "Hà Nội (nội thành)",
+      "type": "district",
+      "slug": "ha-noi",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-ha-noi-129t124.html",
+      "districts": {}
+    },
+    "129": {
+      "id": 129,
+      "name": "TP Hồ Chí Minh / Sài Gòn",
+      "type": "municipality",
+      "slug": "sai-gon",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-sai-gon-129t129.html",
+      "districts": {}
+    },
+    "1111": {
+      "id": 1111,
+      "name": "Bình Thuận",
+      "type": "province",
+      "slug": "binh-thuan",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-binh-thuan-129t1111.html",
+      "districts": {
+        "2961": {
+          "id": 2961,
+          "name": "Phan Thiết",
+          "slug": "phan-thiet-binh-thuan",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html"
+        }
+      }
+    },
+    "1161": {
+      "id": 1161,
+      "name": "Đắk Lắk",
+      "type": "province",
+      "slug": "dak-lak",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-dak-lak-129t1161.html",
+      "districts": {
+        "21431": {
+          "id": 21431,
+          "name": "Buôn Ma Thuột",
+          "slug": "buon-ma-thuot-dak-lak",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-buon-ma-thuot-dak-lak-129t21431.html"
+        }
+      }
+    },
+    "1221": {
+      "id": 1221,
+      "name": "Hà Giang",
+      "type": "province",
+      "slug": "ha-giang",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-ha-giang-129t1221.html",
+      "districts": {
+        "23591": {
+          "id": 23591,
+          "name": "Area 23591",
+          "slug": "nha-trang-khanh-hoa"
+        },
+        "2961": {
+          "id": 2961,
+          "name": "Area 2961",
+          "slug": "phan-thiet-binh-thuan"
+        },
+        "24241": {
+          "id": 24241,
+          "name": "Area 24241",
+          "slug": "sa-pa-lao-cai"
+        },
+        "24701": {
+          "id": 24701,
+          "name": "Area 24701",
+          "slug": "vinh-nghe-an"
+        }
+      }
+    },
+    "1271": {
+      "id": 1271,
+      "name": "Hải Phòng",
+      "type": "municipality",
+      "slug": "hai-phong",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-hai-phong-129t1271.html",
+      "districts": {}
+    },
+    "1321": {
+      "id": 1321,
+      "name": "Khánh Hòa",
+      "type": "province",
+      "slug": "khanh-hoa",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-khanh-hoa-129t1321.html",
+      "districts": {
+        "23591": {
+          "id": 23591,
+          "name": "Nha Trang",
+          "slug": "nha-trang-khanh-hoa",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html"
+        }
+      }
+    },
+    "1361": {
+      "id": 1361,
+      "name": "Lâm Đồng",
+      "type": "province",
+      "slug": "lam-dong",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-lam-dong-129t1361.html",
+      "districts": {
+        "23991": {
+          "id": 23991,
+          "name": "Đà Lạt",
+          "slug": "da-lat-lam-dong",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html"
+        }
+      }
+    },
+    "1381": {
+      "id": 1381,
+      "name": "Lào Cai",
+      "type": "province",
+      "slug": "lao-cai",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-lao-cai-129t1381.html",
+      "districts": {
+        "24241": {
+          "id": 24241,
+          "name": "Sa Pa",
+          "slug": "sa-pa-lao-cai",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-sa-pa-lao-cai-129t24241.html"
+        }
+      }
+    },
+    "1411": {
+      "id": 1411,
+      "name": "Nghệ An",
+      "type": "province",
+      "slug": "nghe-an",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nghe-an-129t1411.html",
+      "districts": {
+        "24701": {
+          "id": 24701,
+          "name": "Vinh",
+          "slug": "vinh-nghe-an",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-vinh-nghe-an-129t24701.html"
+        }
+      }
+    },
+    "1521": {
+      "id": 1521,
+      "name": "Sơn La",
+      "type": "province",
+      "slug": "son-la",
+      "vexere_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-son-la-129t1521.html",
+      "districts": {
+        "25851": {
+          "id": 25851,
+          "name": "Mộc Châu",
+          "slug": "moc-chau-son-la",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-moc-chau-son-la-129t25851.html"
+        }
+      }
+    }
+  }
+}

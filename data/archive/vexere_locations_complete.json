@@ -1,0 +1,248 @@
+{
+  "provinces": {
+    "1": {
+      "id": 1,
+      "name": "Hà Nội",
+      "areas": {}
+    },
+    "121": {
+      "id": 121,
+      "name": "Bà Rịa-Vũng Tàu",
+      "areas": {
+        "2131": "Vũng Tàu",
+        "23991": "Đà Lạt",
+        "23591": "Nha Trang",
+        "21431": "Buôn Ma Thuột",
+        "1271": "Hải Phòng",
+        "24701": "Vinh",
+        "24241": "Sa Pa"
+      }
+    },
+    "124": {
+      "id": 124,
+      "name": "Hà Nội (nội thành)",
+      "areas": {
+        "23991": "Đà Lạt",
+        "2131": "Vũng Tàu",
+        "23591": "Nha Trang",
+        "121": "Ba Ria Vung Tau",
+        "21431": "Buôn Ma Thuột"
+      }
+    },
+    "129": {
+      "id": 129,
+      "name": "TP Hồ Chí Minh / Sài Gòn",
+      "areas": {
+        "1271": "Hải Phòng",
+        "24701": "Vinh",
+        "24241": "Sa Pa",
+        "121": "Ba Ria Vung Tau"
+      }
+    },
+    "1111": {
+      "id": 1111,
+      "name": "Bình Thuận",
+      "areas": {
+        "23991": "Đà Lạt",
+        "2131": "Vũng Tàu",
+        "23591": "Nha Trang",
+        "21431": "Buôn Ma Thuột",
+        "1271": "Hải Phòng",
+        "24701": "Vinh",
+        "24241": "Sa Pa"
+      }
+    },
+    "1161": {
+      "id": 1161,
+      "name": "Đắk Lắk",
+      "areas": {
+        "23991": "Đà Lạt",
+        "2131": "Vũng Tàu",
+        "23591": "Nha Trang",
+        "21431": "Buôn Ma Thuột",
+        "1271": "Hải Phòng",
+        "24241": "Sa Pa",
+        "24701": "Vinh"
+      }
+    },
+    "1221": {
+      "id": 1221,
+      "name": "Hà Giang",
+      "areas": {
+        "2961": "Phan Thiết",
+        "23991": "Đà Lạt",
+        "23591": "Nha Trang",
+        "2131": "Vũng Tàu",
+        "121": "Ba Ria Vung Tau",
+        "21431": "Buôn Ma Thuột",
+        "1271": "Hải Phòng",
+        "24701": "Vinh",
+        "24241": "Sa Pa"
+      }
+    },
+    "1271": {
+      "id": 1271,
+      "name": "Hải Phòng",
+      "areas": {
+        "24241": "Sa Pa",
+        "1221": "Hà Giang",
+        "25851": "Mộc Châu",
+        "24701": "Vinh",
+        "1411": "Nghệ An (tỉnh)",
+        "1381": "Lào Cai (tỉnh)",
+        "1521": "Sơn La (tỉnh)",
+        "23991": "Đà Lạt",
+        "2131": "Vũng Tàu",
+        "23591": "Nha Trang",
+        "21431": "Buôn Ma Thuột"
+      }
+    },
+    "1281": {
+      "id": 1281,
+      "name": "Khánh Hòa",
+      "areas": {
+        "23991": "Đà Lạt",
+        "2131": "Vũng Tàu",
+        "23591": "Nha Trang",
+        "21431": "Buôn Ma Thuột",
+        "1271": "Hải Phòng",
+        "1221": "Hà Giang",
+        "24241": "Sa Pa",
+        "25851": "Mộc Châu",
+        "24701": "Vinh",
+        "1411": "Nghệ An (tỉnh)"
+      }
+    },
+    "1361": {
+      "id": 1361,
+      "name": "Lâm Đồng",
+      "areas": {
+        "23991": "Đà Lạt",
+        "2131": "Vũng Tàu",
+        "23591": "Nha Trang",
+        "21431": "Buôn Ma Thuột",
+        "1271": "Hải Phòng",
+        "24241": "Sa Pa",
+        "24701": "Vinh"
+      }
+    },
+    "1381": {
+      "id": 1381,
+      "name": "Lào Cai",
+      "areas": {
+        "23991": "Đà Lạt",
+        "2131": "Vũng Tàu",
+        "23591": "Nha Trang",
+        "21431": "Buôn Ma Thuột",
+        "1271": "Hải Phòng",
+        "24701": "Vinh",
+        "24241": "Sa Pa"
+      }
+    },
+    "1411": {
+      "id": 1411,
+      "name": "Nghệ An",
+      "areas": {
+        "23991": "Đà Lạt",
+        "2131": "Vũng Tàu",
+        "23591": "Nha Trang",
+        "21431": "Buôn Ma Thuột",
+        "1271": "Hải Phòng",
+        "24701": "Vinh",
+        "24241": "Sa Pa"
+      }
+    },
+    "1521": {
+      "id": 1521,
+      "name": "Sơn La",
+      "areas": {
+        "2961": "Phan Thiết",
+        "23991": "Đà Lạt",
+        "23591": "Nha Trang",
+        "2131": "Vũng Tàu",
+        "121": "Ba Ria Vung Tau",
+        "21431": "Buôn Ma Thuột",
+        "1271": "Hải Phòng",
+        "24701": "Vinh",
+        "24241": "Sa Pa"
+      }
+    },
+    "2131": {
+      "id": 2131,
+      "name": "Province ID 2131",
+      "areas": {
+        "23991": "Đà Lạt",
+        "23591": "Nha Trang",
+        "2961": "Phan Thiết",
+        "21431": "Buôn Ma Thuột"
+      }
+    }
+  },
+  "detailed_routes": {
+    "23991": {
+      "name": "Đà Lạt",
+      "province": "Lâm Đồng",
+      "parent_province_id": 2131
+    },
+    "23591": {
+      "name": "Nha Trang",
+      "province": "Khánh Hòa",
+      "parent_province_id": 2131
+    },
+    "2961": {
+      "name": "Phan Thiết",
+      "province": "Bình Thuận",
+      "parent_province_id": 2131
+    },
+    "21431": {
+      "name": "Buôn Ma Thuột",
+      "province": "Đắk Lắk",
+      "parent_province_id": 2131
+    },
+    "2131": {
+      "name": "Vũng Tàu",
+      "province": "Bà Rịa-Vũng Tàu",
+      "parent_province_id": 121
+    },
+    "24241": {
+      "name": "Sa Pa",
+      "province": "Lào Cai",
+      "parent_province_id": 1271
+    },
+    "1221": {
+      "name": "Hà Giang",
+      "province": "Hà Giang",
+      "parent_province_id": 1271
+    },
+    "25851": {
+      "name": "Mộc Châu",
+      "province": "Sơn La",
+      "parent_province_id": 1271
+    },
+    "1271": {
+      "name": "Hải Phòng",
+      "province": "Hải Phòng",
+      "parent_province_id": null
+    },
+    "24701": {
+      "name": "Vinh",
+      "province": "Nghệ An",
+      "parent_province_id": 1271
+    },
+    "1411": {
+      "name": "Nghệ An (tỉnh)",
+      "province": "Nghệ An",
+      "parent_province_id": 1271
+    },
+    "1381": {
+      "name": "Lào Cai (tỉnh)",
+      "province": "Lào Cai",
+      "parent_province_id": 1271
+    },
+    "1521": {
+      "name": "Sơn La (tỉnh)",
+      "province": "Sơn La",
+      "parent_province_id": 1271
+    }
+  }
+}

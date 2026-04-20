@@ -1,0 +1,779 @@
+{
+  "metadata": {
+    "source": "vexere.com",
+    "scraped_date": "2026-04-19",
+    "total_provinces": 63,
+    "total_districts_with_routes": 8
+  },
+  "provinces": {
+    "1": {
+      "primary_id": 1,
+      "all_ids": [
+        1,
+        341,
+        124
+      ],
+      "name_vi": "Hà Nội",
+      "name_en": "Hanoi",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t1.html",
+      "districts": []
+    },
+    "111": {
+      "primary_id": 111,
+      "all_ids": [
+        111
+      ],
+      "name_vi": "An Giang",
+      "name_en": "An Giang",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t111.html",
+      "districts": []
+    },
+    "121": {
+      "primary_id": 121,
+      "all_ids": [
+        121
+      ],
+      "name_vi": "Bà Rịa - Vũng Tàu",
+      "name_en": "Ba Ria - Vung Tau",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t121.html",
+      "districts": [
+        {
+          "id": 2131,
+          "name_vi": "Vũng Tàu",
+          "name_en": "Vung Tau City",
+          "slug": "vung-tau-ba-ria-vung-tau",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-vung-tau-ba-ria-vung-tau-129t2131.html"
+        }
+      ]
+    },
+    "129": {
+      "primary_id": 129,
+      "all_ids": [
+        129,
+        681
+      ],
+      "name_vi": "TP Hồ Chí Minh",
+      "name_en": "Ho Chi Minh City",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t129.html",
+      "districts": []
+    },
+    "131": {
+      "primary_id": 131,
+      "all_ids": [
+        131
+      ],
+      "name_vi": "Bắc Giang",
+      "name_en": "Bac Giang",
+      "has_active_routes": false,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t131.html",
+      "districts": []
+    },
+    "141": {
+      "primary_id": 141,
+      "all_ids": [
+        141
+      ],
+      "name_vi": "Bắc Kạn",
+      "name_en": "Bac Kan",
+      "has_active_routes": false,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t141.html",
+      "districts": []
+    },
+    "151": {
+      "primary_id": 151,
+      "all_ids": [
+        151
+      ],
+      "name_vi": "Bạc Liêu",
+      "name_en": "Bac Lieu",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t151.html",
+      "districts": []
+    },
+    "161": {
+      "primary_id": 161,
+      "all_ids": [
+        161
+      ],
+      "name_vi": "Bắc Ninh",
+      "name_en": "Bac Ninh",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t161.html",
+      "districts": []
+    },
+    "171": {
+      "primary_id": 171,
+      "all_ids": [
+        171
+      ],
+      "name_vi": "Bến Tre",
+      "name_en": "Ben Tre",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t171.html",
+      "districts": []
+    },
+    "181": {
+      "primary_id": 181,
+      "all_ids": [
+        181
+      ],
+      "name_vi": "Bình Định",
+      "name_en": "Binh Dinh",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t181.html",
+      "districts": []
+    },
+    "191": {
+      "primary_id": 191,
+      "all_ids": [
+        191
+      ],
+      "name_vi": "Bình Dương",
+      "name_en": "Binh Duong",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t191.html",
+      "districts": []
+    },
+    "201": {
+      "primary_id": 201,
+      "all_ids": [
+        201
+      ],
+      "name_vi": "Bình Phước",
+      "name_en": "Binh Phuoc",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t201.html",
+      "districts": []
+    },
+    "211": {
+      "primary_id": 211,
+      "all_ids": [
+        211,
+        1111
+      ],
+      "name_vi": "Bình Thuận",
+      "name_en": "Binh Thuan",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t211.html",
+      "districts": [
+        {
+          "id": 2961,
+          "name_vi": "Phan Thiết",
+          "name_en": "Phan Thiet City",
+          "slug": "phan-thiet-binh-thuan",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-phan-thiet-binh-thuan-129t2961.html"
+        }
+      ]
+    },
+    "221": {
+      "primary_id": 221,
+      "all_ids": [
+        221
+      ],
+      "name_vi": "Cà Mau",
+      "name_en": "Ca Mau",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t221.html",
+      "districts": []
+    },
+    "231": {
+      "primary_id": 231,
+      "all_ids": [
+        231
+      ],
+      "name_vi": "Cần Thơ",
+      "name_en": "Can Tho",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t231.html",
+      "districts": []
+    },
+    "241": {
+      "primary_id": 241,
+      "all_ids": [
+        241
+      ],
+      "name_vi": "Cao Bằng",
+      "name_en": "Cao Bang",
+      "has_active_routes": false,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t241.html",
+      "districts": []
+    },
+    "251": {
+      "primary_id": 251,
+      "all_ids": [
+        251
+      ],
+      "name_vi": "Đà Nẵng",
+      "name_en": "Da Nang",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t251.html",
+      "districts": []
+    },
+    "261": {
+      "primary_id": 261,
+      "all_ids": [
+        261,
+        1161
+      ],
+      "name_vi": "Đắk Lắk",
+      "name_en": "Dak Lak",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t261.html",
+      "districts": [
+        {
+          "id": 21431,
+          "name_vi": "Buôn Ma Thuột",
+          "name_en": "Buon Ma Thuot City",
+          "slug": "buon-ma-thuot-dak-lak",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-buon-ma-thuot-dak-lak-129t21431.html"
+        }
+      ]
+    },
+    "271": {
+      "primary_id": 271,
+      "all_ids": [
+        271
+      ],
+      "name_vi": "Đắk Nông",
+      "name_en": "Dak Nong",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t271.html",
+      "districts": []
+    },
+    "281": {
+      "primary_id": 281,
+      "all_ids": [
+        281
+      ],
+      "name_vi": "Điện Biên",
+      "name_en": "Dien Bien",
+      "has_active_routes": false,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t281.html",
+      "districts": []
+    },
+    "291": {
+      "primary_id": 291,
+      "all_ids": [
+        291
+      ],
+      "name_vi": "Đồng Nai",
+      "name_en": "Dong Nai",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t291.html",
+      "districts": []
+    },
+    "301": {
+      "primary_id": 301,
+      "all_ids": [
+        301
+      ],
+      "name_vi": "Đồng Tháp",
+      "name_en": "Dong Thap",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t301.html",
+      "districts": []
+    },
+    "311": {
+      "primary_id": 311,
+      "all_ids": [
+        311
+      ],
+      "name_vi": "Gia Lai",
+      "name_en": "Gia Lai",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t311.html",
+      "districts": []
+    },
+    "321": {
+      "primary_id": 321,
+      "all_ids": [
+        321,
+        1221
+      ],
+      "name_vi": "Hà Giang",
+      "name_en": "Ha Giang",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t321.html",
+      "districts": []
+    },
+    "331": {
+      "primary_id": 331,
+      "all_ids": [
+        331
+      ],
+      "name_vi": "Hà Nam",
+      "name_en": "Ha Nam",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t331.html",
+      "districts": []
+    },
+    "351": {
+      "primary_id": 351,
+      "all_ids": [
+        351
+      ],
+      "name_vi": "Hà Tĩnh",
+      "name_en": "Ha Tinh",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t351.html",
+      "districts": []
+    },
+    "361": {
+      "primary_id": 361,
+      "all_ids": [
+        361
+      ],
+      "name_vi": "Hải Dương",
+      "name_en": "Hai Duong",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t361.html",
+      "districts": []
+    },
+    "371": {
+      "primary_id": 371,
+      "all_ids": [
+        371,
+        1271
+      ],
+      "name_vi": "Hải Phòng",
+      "name_en": "Hai Phong",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t371.html",
+      "districts": []
+    },
+    "381": {
+      "primary_id": 381,
+      "all_ids": [
+        381
+      ],
+      "name_vi": "Hậu Giang",
+      "name_en": "Hau Giang",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t381.html",
+      "districts": []
+    },
+    "391": {
+      "primary_id": 391,
+      "all_ids": [
+        391
+      ],
+      "name_vi": "Hòa Bình",
+      "name_en": "Hoa Binh",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t391.html",
+      "districts": []
+    },
+    "401": {
+      "primary_id": 401,
+      "all_ids": [
+        401
+      ],
+      "name_vi": "Hưng Yên",
+      "name_en": "Hung Yen",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t401.html",
+      "districts": []
+    },
+    "411": {
+      "primary_id": 411,
+      "all_ids": [
+        411,
+        1321
+      ],
+      "name_vi": "Khánh Hòa",
+      "name_en": "Khanh Hoa",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t411.html",
+      "districts": [
+        {
+          "id": 23591,
+          "name_vi": "Nha Trang",
+          "name_en": "Nha Trang City",
+          "slug": "nha-trang-khanh-hoa",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-nha-trang-khanh-hoa-129t23591.html"
+        }
+      ]
+    },
+    "421": {
+      "primary_id": 421,
+      "all_ids": [
+        421
+      ],
+      "name_vi": "Kiên Giang",
+      "name_en": "Kien Giang",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t421.html",
+      "districts": []
+    },
+    "431": {
+      "primary_id": 431,
+      "all_ids": [
+        431
+      ],
+      "name_vi": "Kon Tum",
+      "name_en": "Kon Tum",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t431.html",
+      "districts": []
+    },
+    "441": {
+      "primary_id": 441,
+      "all_ids": [
+        441
+      ],
+      "name_vi": "Lai Châu",
+      "name_en": "Lai Chau",
+      "has_active_routes": false,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t441.html",
+      "districts": []
+    },
+    "451": {
+      "primary_id": 451,
+      "all_ids": [
+        451,
+        1361
+      ],
+      "name_vi": "Lâm Đồng",
+      "name_en": "Lam Dong",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t451.html",
+      "districts": [
+        {
+          "id": 23991,
+          "name_vi": "Đà Lạt",
+          "name_en": "Da Lat City",
+          "slug": "da-lat-lam-dong",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-da-lat-lam-dong-129t23991.html"
+        }
+      ]
+    },
+    "461": {
+      "primary_id": 461,
+      "all_ids": [
+        461
+      ],
+      "name_vi": "Lạng Sơn",
+      "name_en": "Lang Son",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t461.html",
+      "districts": []
+    },
+    "471": {
+      "primary_id": 471,
+      "all_ids": [
+        471,
+        1381
+      ],
+      "name_vi": "Lào Cai",
+      "name_en": "Lao Cai",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t471.html",
+      "districts": [
+        {
+          "id": 24241,
+          "name_vi": "Sa Pa",
+          "name_en": "Sa Pa Town",
+          "slug": "sa-pa-lao-cai",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-sa-pa-lao-cai-129t24241.html"
+        }
+      ]
+    },
+    "481": {
+      "primary_id": 481,
+      "all_ids": [
+        481
+      ],
+      "name_vi": "Long An",
+      "name_en": "Long An",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t481.html",
+      "districts": []
+    },
+    "491": {
+      "primary_id": 491,
+      "all_ids": [
+        491
+      ],
+      "name_vi": "Nam Định",
+      "name_en": "Nam Dinh",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t491.html",
+      "districts": []
+    },
+    "501": {
+      "primary_id": 501,
+      "all_ids": [
+        501,
+        1411
+      ],
+      "name_vi": "Nghệ An",
+      "name_en": "Nghe An",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t501.html",
+      "districts": [
+        {
+          "id": 24701,
+          "name_vi": "Vinh",
+          "name_en": "Vinh City",
+          "slug": "vinh-nghe-an",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-vinh-nghe-an-129t24701.html"
+        }
+      ]
+    },
+    "511": {
+      "primary_id": 511,
+      "all_ids": [
+        511
+      ],
+      "name_vi": "Ninh Bình",
+      "name_en": "Ninh Binh",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t511.html",
+      "districts": []
+    },
+    "521": {
+      "primary_id": 521,
+      "all_ids": [
+        521
+      ],
+      "name_vi": "Ninh Thuận",
+      "name_en": "Ninh Thuan",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t521.html",
+      "districts": []
+    },
+    "531": {
+      "primary_id": 531,
+      "all_ids": [
+        531
+      ],
+      "name_vi": "Phú Thọ",
+      "name_en": "Phu Tho",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t531.html",
+      "districts": []
+    },
+    "541": {
+      "primary_id": 541,
+      "all_ids": [
+        541
+      ],
+      "name_vi": "Phú Yên",
+      "name_en": "Phu Yen",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t541.html",
+      "districts": []
+    },
+    "551": {
+      "primary_id": 551,
+      "all_ids": [
+        551
+      ],
+      "name_vi": "Quảng Bình",
+      "name_en": "Quang Binh",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t551.html",
+      "districts": []
+    },
+    "561": {
+      "primary_id": 561,
+      "all_ids": [
+        561
+      ],
+      "name_vi": "Quảng Nam",
+      "name_en": "Quang Nam",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t561.html",
+      "districts": []
+    },
+    "571": {
+      "primary_id": 571,
+      "all_ids": [
+        571
+      ],
+      "name_vi": "Quảng Ngãi",
+      "name_en": "Quang Ngai",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t571.html",
+      "districts": []
+    },
+    "581": {
+      "primary_id": 581,
+      "all_ids": [
+        581
+      ],
+      "name_vi": "Quảng Ninh",
+      "name_en": "Quang Ninh",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t581.html",
+      "districts": []
+    },
+    "591": {
+      "primary_id": 591,
+      "all_ids": [
+        591
+      ],
+      "name_vi": "Quảng Trị",
+      "name_en": "Quang Tri",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t591.html",
+      "districts": []
+    },
+    "601": {
+      "primary_id": 601,
+      "all_ids": [
+        601
+      ],
+      "name_vi": "Sóc Trăng",
+      "name_en": "Soc Trang",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t601.html",
+      "districts": []
+    },
+    "611": {
+      "primary_id": 611,
+      "all_ids": [
+        611,
+        1521
+      ],
+      "name_vi": "Sơn La",
+      "name_en": "Son La",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t611.html",
+      "districts": [
+        {
+          "id": 25851,
+          "name_vi": "Mộc Châu",
+          "name_en": "Moc Chau Town",
+          "slug": "moc-chau-son-la",
+          "url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-moc-chau-son-la-129t25851.html"
+        }
+      ]
+    },
+    "621": {
+      "primary_id": 621,
+      "all_ids": [
+        621
+      ],
+      "name_vi": "Tây Ninh",
+      "name_en": "Tay Ninh",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t621.html",
+      "districts": []
+    },
+    "631": {
+      "primary_id": 631,
+      "all_ids": [
+        631
+      ],
+      "name_vi": "Thái Bình",
+      "name_en": "Thai Binh",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t631.html",
+      "districts": []
+    },
+    "641": {
+      "primary_id": 641,
+      "all_ids": [
+        641
+      ],
+      "name_vi": "Thái Nguyên",
+      "name_en": "Thai Nguyen",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t641.html",
+      "districts": []
+    },
+    "651": {
+      "primary_id": 651,
+      "all_ids": [
+        651
+      ],
+      "name_vi": "Thanh Hóa",
+      "name_en": "Thanh Hoa",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t651.html",
+      "districts": []
+    },
+    "661": {
+      "primary_id": 661,
+      "all_ids": [
+        661
+      ],
+      "name_vi": "Thừa Thiên Huế",
+      "name_en": "Thua Thien Hue",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t661.html",
+      "districts": []
+    },
+    "671": {
+      "primary_id": 671,
+      "all_ids": [
+        671
+      ],
+      "name_vi": "Tiền Giang",
+      "name_en": "Tien Giang",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t671.html",
+      "districts": []
+    },
+    "691": {
+      "primary_id": 691,
+      "all_ids": [
+        691
+      ],
+      "name_vi": "Trà Vinh",
+      "name_en": "Tra Vinh",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t691.html",
+      "districts": []
+    },
+    "701": {
+      "primary_id": 701,
+      "all_ids": [
+        701
+      ],
+      "name_vi": "Tuyên Quang",
+      "name_en": "Tuyen Quang",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t701.html",
+      "districts": []
+    },
+    "711": {
+      "primary_id": 711,
+      "all_ids": [
+        711
+      ],
+      "name_vi": "Vĩnh Long",
+      "name_en": "Vinh Long",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t711.html",
+      "districts": []
+    },
+    "721": {
+      "primary_id": 721,
+      "all_ids": [
+        721
+      ],
+      "name_vi": "Vĩnh Phúc",
+      "name_en": "Vinh Phuc",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t721.html",
+      "districts": []
+    },
+    "731": {
+      "primary_id": 731,
+      "all_ids": [
+        731
+      ],
+      "name_vi": "Yên Bái",
+      "name_en": "Yen Bai",
+      "has_active_routes": true,
+      "vexere_province_url": "https://vexere.com/vi-VN/ve-xe-khach-tu-sai-gon-di-x-129t731.html",
+      "districts": []
+    }
+  }
+}

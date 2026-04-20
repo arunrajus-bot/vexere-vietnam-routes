@@ -1,0 +1,17 @@
+﻿Province_ID,Province_Name,Province_Type,District_ID,District_Name,District_Slug
+1,Hà Nội,municipality,,,
+121,Bà Rịa - Vũng Tàu,province,2131,Vũng Tàu,vung-tau-ba-ria-vung-tau
+124,Hà Nội (nội thành),district,,,
+129,TP Hồ Chí Minh / Sài Gòn,municipality,,,
+1111,Bình Thuận,province,2961,Phan Thiết,phan-thiet-binh-thuan
+1161,Đắk Lắk,province,21431,Buôn Ma Thuột,buon-ma-thuot-dak-lak
+1221,Hà Giang,province,2961,Phan Thiết,phan-thiet-binh-thuan
+1221,Hà Giang,province,23591,Nha Trang,nha-trang-khanh-hoa
+1221,Hà Giang,province,24241,Sa Pa,sa-pa-lao-cai
+1221,Hà Giang,province,24701,Vinh,vinh-nghe-an
+1271,Hải Phòng,municipality,,,
+1321,Khánh Hòa,province,23591,Nha Trang,nha-trang-khanh-hoa
+1361,Lâm Đồng,province,23991,Đà Lạt,da-lat-lam-dong
+1381,Lào Cai,province,24241,Sa Pa,sa-pa-lao-cai
+1411,Nghệ An,province,24701,Vinh,vinh-nghe-an
+1521,Sơn La,province,25851,Mộc Châu,moc-chau-son-la

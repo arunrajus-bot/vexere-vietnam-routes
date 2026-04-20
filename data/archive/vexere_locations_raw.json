@@ -1,0 +1,506 @@
+{
+  "known_provinces": {
+    "1": {
+      "slug": "ha-noi",
+      "name": "Hà Nội"
+    },
+    "121": {
+      "slug": "ba-ria-vung-tau",
+      "name": "Bà Rịa-Vũng Tàu"
+    },
+    "124": {
+      "slug": "ha-noi",
+      "name": "Hà Nội (nội thành)"
+    },
+    "129": {
+      "slug": "sai-gon",
+      "name": "Sài Gòn / TP Hồ Chí Minh"
+    },
+    "1221": {
+      "slug": "ha-giang",
+      "name": "Hà Giang"
+    },
+    "1271": {
+      "slug": "hai-phong",
+      "name": "Hải Phòng"
+    },
+    "1281": {
+      "slug": "khanh-hoa",
+      "name": "Khánh Hòa"
+    },
+    "131": {
+      "slug": "binh-thuan",
+      "name": "Bình Thuận"
+    },
+    "1361": {
+      "slug": "lam-dong",
+      "name": "Lâm Đồng"
+    },
+    "1411": {
+      "slug": "nghe-an",
+      "name": "Nghệ An"
+    }
+  },
+  "known_districts": {
+    "2961": {
+      "slug": "phan-thiet-binh-thuan",
+      "name": "Phan Thiết",
+      "province": "Bình Thuận"
+    },
+    "21431": {
+      "slug": "buon-ma-thuot-dak-lak",
+      "name": "Buôn Ma Thuột",
+      "province": "Đắk Lắk"
+    },
+    "23591": {
+      "slug": "nha-trang-khanh-hoa",
+      "name": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "23991": {
+      "slug": "da-lat-lam-dong",
+      "name": "Đà Lạt",
+      "province": "Lâm Đồng"
+    },
+    "24241": {
+      "slug": "sa-pa-lao-cai",
+      "name": "Sa Pa",
+      "province": "Lào Cai"
+    },
+    "25851": {
+      "slug": "moc-chau-son-la",
+      "name": "Mộc Châu",
+      "province": "Sơn La"
+    }
+  },
+  "discovered_from_province_pages": {
+    "Hà Giang": {
+      "province_id": 1221,
+      "province_slug": "ha-giang",
+      "areas": {
+        "23991": "Du lịch Đà Lạt:",
+        "23591": "Du lịch Nha Trang:",
+        "121": "Du lịch Vũng Tàu:",
+        "2961": "Du lịch Phan Thiết:",
+        "21431": "Du lịch Buôn Ma Thuột:",
+        "2131": true
+      }
+    },
+    "Hải Phòng": {
+      "province_id": 1271,
+      "province_slug": "hai-phong",
+      "areas": {
+        "21431": true,
+        "2131": true,
+        "23591": true,
+        "23991": true
+      }
+    },
+    "Khánh Hòa": {
+      "province_id": 1281,
+      "province_slug": "khanh-hoa",
+      "areas": {
+        "21431": true,
+        "2131": true,
+        "23591": true,
+        "23991": true
+      }
+    },
+    "Bình Thuận": {
+      "province_id": 131,
+      "province_slug": "binh-thuan",
+      "areas": {
+        "23991": "Du lịch Đà Lạt:",
+        "23591": "Du lịch Nha Trang:",
+        "121": "Du lịch Vũng Tàu:",
+        "2961": "Du lịch Phan Thiết:",
+        "21431": "Du lịch Buôn Ma Thuột:",
+        "2131": true
+      }
+    },
+    "Lâm Đồng": {
+      "province_id": 1361,
+      "province_slug": "lam-dong",
+      "areas": {
+        "21431": true,
+        "2131": true,
+        "23591": true,
+        "23991": true
+      }
+    },
+    "Nghệ An": {
+      "province_id": 1411,
+      "province_slug": "nghe-an",
+      "areas": {
+        "21431": true,
+        "2131": true,
+        "23591": true,
+        "23991": true
+      }
+    },
+    "Bà Rịa-Vũng Tàu": {
+      "province_id": 121,
+      "province_slug": "ba-ria-vung-tau",
+      "areas": {
+        "21431": true,
+        "2131": true,
+        "23591": true,
+        "23991": true
+      }
+    }
+  },
+  "discovered_from_routes": {
+    "129": [
+      {
+        "dest_id": 23991,
+        "slug": "sai-gon-di-da-lat-lam-dong"
+      },
+      {
+        "dest_id": 23991,
+        "slug": "sai-gon-di-da-lat-lam-dong"
+      },
+      {
+        "dest_id": 1361,
+        "slug": "sai-gon-di-lam-dong"
+      },
+      {
+        "dest_id": 21431,
+        "slug": "sai-gon-di-buon-ma-thuot-dak-lak"
+      },
+      {
+        "dest_id": 2131,
+        "slug": "sai-gon-di-vung-tau-ba-ria-vung-tau"
+      },
+      {
+        "dest_id": 23591,
+        "slug": "sai-gon-di-nha-trang-khanh-hoa"
+      },
+      {
+        "dest_id": 23991,
+        "slug": "sai-gon-di-da-lat-lam-dong"
+      },
+      {
+        "dest_id": 23591,
+        "slug": "sai-gon-di-nha-trang-khanh-hoa"
+      },
+      {
+        "dest_id": 23591,
+        "slug": "sai-gon-di-nha-trang-khanh-hoa"
+      },
+      {
+        "dest_id": 1321,
+        "slug": "sai-gon-di-khanh-hoa"
+      },
+      {
+        "dest_id": 21431,
+        "slug": "sai-gon-di-buon-ma-thuot-dak-lak"
+      },
+      {
+        "dest_id": 2131,
+        "slug": "sai-gon-di-vung-tau-ba-ria-vung-tau"
+      },
+      {
+        "dest_id": 23591,
+        "slug": "sai-gon-di-nha-trang-khanh-hoa"
+      },
+      {
+        "dest_id": 23991,
+        "slug": "sai-gon-di-da-lat-lam-dong"
+      },
+      {
+        "dest_id": 2961,
+        "slug": "sai-gon-di-phan-thiet-binh-thuan"
+      },
+      {
+        "dest_id": 2961,
+        "slug": "sai-gon-di-phan-thiet-binh-thuan"
+      },
+      {
+        "dest_id": 1111,
+        "slug": "sai-gon-di-binh-thuan"
+      },
+      {
+        "dest_id": 21431,
+        "slug": "sai-gon-di-buon-ma-thuot-dak-lak"
+      },
+      {
+        "dest_id": 2131,
+        "slug": "sai-gon-di-vung-tau-ba-ria-vung-tau"
+      },
+      {
+        "dest_id": 23591,
+        "slug": "sai-gon-di-nha-trang-khanh-hoa"
+      },
+      {
+        "dest_id": 23991,
+        "slug": "sai-gon-di-da-lat-lam-dong"
+      },
+      {
+        "dest_id": 21431,
+        "slug": "sai-gon-di-buon-ma-thuot-dak-lak"
+      },
+      {
+        "dest_id": 21431,
+        "slug": "sai-gon-di-buon-ma-thuot-dak-lak"
+      },
+      {
+        "dest_id": 1161,
+        "slug": "sai-gon-di-dak-lak"
+      },
+      {
+        "dest_id": 21431,
+        "slug": "sai-gon-di-buon-ma-thuot-dak-lak"
+      },
+      {
+        "dest_id": 2131,
+        "slug": "sai-gon-di-vung-tau-ba-ria-vung-tau"
+      },
+      {
+        "dest_id": 23591,
+        "slug": "sai-gon-di-nha-trang-khanh-hoa"
+      },
+      {
+        "dest_id": 23991,
+        "slug": "sai-gon-di-da-lat-lam-dong"
+      },
+      {
+        "dest_id": 21431,
+        "slug": "sai-gon-di-buon-ma-thuot-dak-lak"
+      },
+      {
+        "dest_id": 2131,
+        "slug": "sai-gon-di-vung-tau-ba-ria-vung-tau"
+      },
+      {
+        "dest_id": 23591,
+        "slug": "sai-gon-di-nha-trang-khanh-hoa"
+      },
+      {
+        "dest_id": 23991,
+        "slug": "sai-gon-di-da-lat-lam-dong"
+      },
+      {
+        "dest_id": 21431,
+        "slug": "sai-gon-di-buon-ma-thuot-dak-lak"
+      },
+      {
+        "dest_id": 2131,
+        "slug": "sai-gon-di-vung-tau-ba-ria-vung-tau"
+      },
+      {
+        "dest_id": 23591,
+        "slug": "sai-gon-di-nha-trang-khanh-hoa"
+      },
+      {
+        "dest_id": 23991,
+        "slug": "sai-gon-di-da-lat-lam-dong"
+      },
+      {
+        "dest_id": 21431,
+        "slug": "sai-gon-di-buon-ma-thuot-dak-lak"
+      },
+      {
+        "dest_id": 2131,
+        "slug": "sai-gon-di-vung-tau-ba-ria-vung-tau"
+      },
+      {
+        "dest_id": 23591,
+        "slug": "sai-gon-di-nha-trang-khanh-hoa"
+      },
+      {
+        "dest_id": 23991,
+        "slug": "sai-gon-di-da-lat-lam-dong"
+      },
+      {
+        "dest_id": 21431,
+        "slug": "sai-gon-di-buon-ma-thuot-dak-lak"
+      },
+      {
+        "dest_id": 2131,
+        "slug": "sai-gon-di-vung-tau-ba-ria-vung-tau"
+      },
+      {
+        "dest_id": 23591,
+        "slug": "sai-gon-di-nha-trang-khanh-hoa"
+      },
+      {
+        "dest_id": 23991,
+        "slug": "sai-gon-di-da-lat-lam-dong"
+      },
+      {
+        "dest_id": 21431,
+        "slug": "sai-gon-di-buon-ma-thuot-dak-lak"
+      },
+      {
+        "dest_id": 2131,
+        "slug": "sai-gon-di-vung-tau-ba-ria-vung-tau"
+      },
+      {
+        "dest_id": 23591,
+        "slug": "sai-gon-di-nha-trang-khanh-hoa"
+      },
+      {
+        "dest_id": 23991,
+        "slug": "sai-gon-di-da-lat-lam-dong"
+      }
+    ],
+    "124": [
+      {
+        "dest_id": 24241,
+        "slug": "ha-noi-di-sa-pa-lao-cai"
+      },
+      {
+        "dest_id": 1271,
+        "slug": "ha-noi-di-hai-phong"
+      },
+      {
+        "dest_id": 24701,
+        "slug": "ha-noi-di-vinh-nghe-an"
+      },
+      {
+        "dest_id": 24241,
+        "slug": "ha-noi-di-sa-pa-lao-cai"
+      },
+      {
+        "dest_id": 1271,
+        "slug": "ha-noi-di-hai-phong"
+      },
+      {
+        "dest_id": 24701,
+        "slug": "ha-noi-di-vinh-nghe-an"
+      },
+      {
+        "dest_id": 24241,
+        "slug": "ha-noi-di-sa-pa-lao-cai"
+      },
+      {
+        "dest_id": 1271,
+        "slug": "ha-noi-di-hai-phong"
+      },
+      {
+        "dest_id": 24701,
+        "slug": "ha-noi-di-vinh-nghe-an"
+      },
+      {
+        "dest_id": 24241,
+        "slug": "ha-noi-di-sa-pa-lao-cai"
+      },
+      {
+        "dest_id": 1271,
+        "slug": "ha-noi-di-hai-phong"
+      },
+      {
+        "dest_id": 24701,
+        "slug": "ha-noi-di-vinh-nghe-an"
+      },
+      {
+        "dest_id": 24241,
+        "slug": "ha-noi-di-sa-pa-lao-cai"
+      },
+      {
+        "dest_id": 24241,
+        "slug": "ha-noi-di-sa-pa-lao-cai"
+      },
+      {
+        "dest_id": 1381,
+        "slug": "ha-noi-di-lao-cai"
+      },
+      {
+        "dest_id": 24241,
+        "slug": "ha-noi-di-sa-pa-lao-cai"
+      },
+      {
+        "dest_id": 1271,
+        "slug": "ha-noi-di-hai-phong"
+      },
+      {
+        "dest_id": 24701,
+        "slug": "ha-noi-di-vinh-nghe-an"
+      },
+      {
+        "dest_id": 1221,
+        "slug": "ha-noi-di-ha-giang"
+      },
+      {
+        "dest_id": 1221,
+        "slug": "ha-noi-di-ha-giang"
+      },
+      {
+        "dest_id": 24241,
+        "slug": "ha-noi-di-sa-pa-lao-cai"
+      },
+      {
+        "dest_id": 1271,
+        "slug": "ha-noi-di-hai-phong"
+      },
+      {
+        "dest_id": 24701,
+        "slug": "ha-noi-di-vinh-nghe-an"
+      },
+      {
+        "dest_id": 25851,
+        "slug": "ha-noi-di-moc-chau-son-la"
+      },
+      {
+        "dest_id": 25851,
+        "slug": "ha-noi-di-moc-chau-son-la"
+      },
+      {
+        "dest_id": 1521,
+        "slug": "ha-noi-di-son-la"
+      },
+      {
+        "dest_id": 24241,
+        "slug": "ha-noi-di-sa-pa-lao-cai"
+      },
+      {
+        "dest_id": 1271,
+        "slug": "ha-noi-di-hai-phong"
+      },
+      {
+        "dest_id": 24701,
+        "slug": "ha-noi-di-vinh-nghe-an"
+      },
+      {
+        "dest_id": 1271,
+        "slug": "ha-noi-di-hai-phong"
+      },
+      {
+        "dest_id": 1271,
+        "slug": "ha-noi-di-hai-phong"
+      },
+      {
+        "dest_id": 24241,
+        "slug": "ha-noi-di-sa-pa-lao-cai"
+      },
+      {
+        "dest_id": 1271,
+        "slug": "ha-noi-di-hai-phong"
+      },
+      {
+        "dest_id": 24701,
+        "slug": "ha-noi-di-vinh-nghe-an"
+      },
+      {
+        "dest_id": 1411,
+        "slug": "ha-noi-di-nghe-an"
+      },
+      {
+        "dest_id": 1411,
+        "slug": "ha-noi-di-nghe-an"
+      },
+      {
+        "dest_id": 24241,
+        "slug": "ha-noi-di-sa-pa-lao-cai"
+      },
+      {
+        "dest_id": 1271,
+        "slug": "ha-noi-di-hai-phong"
+      },
+      {
+        "dest_id": 24701,
+        "slug": "ha-noi-di-vinh-nghe-an"
+      }
+    ]
+  }
+}
